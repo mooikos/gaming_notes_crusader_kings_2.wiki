@@ -2,6 +2,33 @@
 
 ## Focus: War
 
+### Alexander/Ashoka the Great
+
+Prerequisites
+- Ruler, Min Age 16
+- Not: Incapable, Prisoner
+- No Lifestyle Trait OR Martial < 8
+- Not Already: Student of Strategy, Adept of Strategy, Strategist
+- Not Completed: [Street Ruffians](#Street-Ruffians)
+- Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
+
+Outcomes
+- Add Modifier: Student of Strategy
+- Wait for 300 days + 900 (?)
+
+*# Part 2*
+
+Outcomes
+- (Needs Student of Strategy)
+  - Remove Modifier: Student of Strategy
+  - Add Modifier: Adept of Strategy
+- (Need No Lifestyle Trait) (Needs Adept of Strategy)
+  - Add Trait: Strategist
+- (Needs Adept of Strategy)
+  - +25 Prestige
+- (Need Strategist)
+  - Add Modifier: Strategic Innovation (1095 days)
+
 ### Drunken Warrior
 
 Prerequisites
@@ -39,6 +66,17 @@ Outcomes
 - +15 Prestige
 - +2 Martial
 - Remove Traits: Frail, Weak
+
+# Horsemanship
+
+Prerequisites
+- Ruler, Min Age 16
+- Not: Incapable, Prisoner
+- Not Completed: [Street Ruffians](#Street-Ruffians)
+- Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
+
+Outcomes
+- +1 Martial
 
 ### Street Ruffians
 
@@ -107,4 +145,15 @@ Outcomes
   - -10 Piety
 - _
   - +1 Martial
-  - -15 Prestige 
+  - -15 Prestige
+
+# Training with the Guard
+
+Prerequisites
+- Ruler, Min Age 16
+- Not: Incapable, Prisoner
+- Not Completed: [Street Ruffians](#Street-Ruffians)
+- Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
+
+Outcomes
+- +1 Martial
