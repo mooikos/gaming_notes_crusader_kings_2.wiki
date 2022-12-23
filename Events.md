@@ -31,14 +31,11 @@ Prerequisites
 - Prerequisite 2
 
 Outcomes
-- Outcome 1
-- Outcome 2
-
-Options
 - (Needs Trait)
-  - Outcome 1
-- _
+  - (if Trait) Outcome 1
   - Outcome 2
+- _
+  - Outcome 3
 
 *# Part 1*
 Prerequisites
