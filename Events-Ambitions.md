@@ -8,23 +8,23 @@ Prerequisites
 - Ruler, Min Age 16
 - Not: Incapable, Prisoner
 - No Lifestyle Trait OR Martial < 8
-- Not Already: Student of Strategy, Adept of Strategy, Strategist
+- Not Already: [Student of Strategy](Modifiers#Student-Of-Strategy), [Adept of Strategy](Modifiers#Adept-Of-Strategy), Strategist
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 Outcomes
-- Add Modifier: Student of Strategy
+- Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
 - Wait for 300 days + 900 (?)
 
 *# Part 2*
 
 Outcomes
-- (Needs Student of Strategy)
-  - Remove Modifier: Student of Strategy
-  - Add Modifier: Adept of Strategy
-- (Need No Lifestyle Trait) (Needs Adept of Strategy)
+- (Needs [Student of Strategy](Modifiers#Student-Of-Strategy))
+  - Remove Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
+  - Add Modifier: [Adept of Strategy](Modifiers#Adept-Of-Strategy)
+- (Need No Lifestyle Trait) (Needs [Adept of Strategy](Modifiers#Adept-Of-Strategy))
   - Add Trait: Strategist
-- (Needs Adept of Strategy)
+- (Needs [Adept of Strategy](Modifiers#Adept-Of-Strategy))
   - +25 Prestige
 - (Need Strategist)
   - Add Modifier: Strategic Innovation (1095 days)
