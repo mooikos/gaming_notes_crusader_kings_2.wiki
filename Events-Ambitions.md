@@ -11,7 +11,6 @@ Prerequisites
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 *# Part 2*
-
 - 
 
 ### Street Ruffians
