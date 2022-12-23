@@ -1,6 +1,6 @@
 # Martial
 
-## Focus: War (+3 Martial, +10 Personal Combat Skill)
+## [Focus: War](https://ck2.paradoxwikis.com/Focus#Focuses)
 
 ### Alexander/Ashoka the Great
 
