@@ -16,3 +16,37 @@ find . -name "*.wav" -type f -delete
 # List
 
 - [Ambition](Events-Ambitions)
+
+# Template
+
+```
+# Sub-Category
+
+## Sub-Sub-Category
+
+### Event Name
+
+Prerequisites
+- Prerequisite 1
+- Prerequisite 2
+
+Outcomes
+- Outcome 1
+- Outcome 2
+
+Options
+- (Needs Trait)
+  - Outcome 1
+- _
+  - Outcome 2
+
+*# Part 1*
+Prerequisites
+..
+
+Outcomes
+..
+
+*# Part 2*
+..
+```
