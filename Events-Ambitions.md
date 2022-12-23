@@ -2,12 +2,44 @@
 
 ## Focus: War
 
+### Street Ruffians
+
+Prerequisites
+- Ruler, Min Age 16
+- Not: Hiding, Incapable, Prisoner (or Other Businesses)
+- Not Completed: [Street Ruffians](#Street-Ruffians)
+- Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
+
+Outcomes
+- _
+  - (if Pacifist) -20 Piety
+  - 50% Part 2 (Success)
+  - 50% Part 3 (Failure)
+- Finish
+
+*# Part 2*
+
+Outcomes
+- +2 Martial
+- +15 Prestige
+
+*# Part 3*
+
+Outcomes
+- (Needs Cruel)
+  - +1 Martial
+  - -10 Piety
+- _
+  - +1 Martial
+  - +15 Prestige
+
 ### Toy Army
 
 Prerequisites
 - Ruler, Man
 - Not: Hiding, Incapable, Prisoner, Unmarried (or Other Businesses)
-- Not Completed: [Toy Army](#Toy-Army), [Street Ruffians](#Street-Ruffians), [Drunken Warrior](#Drunken-Warrior)
+- Not Completed: [Street Ruffians](#Street-Ruffians), [Toy Army](#Toy-Army)
+- Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 Outcomes
 - +1 Martial
@@ -17,7 +49,7 @@ Outcomes
 Prerequisites:
 - Min Age 16
 
-Options
+Outcomes
 - Wait for 10 days
   - 50% Part 3 (Success)
   - 50% Part 4 (Failure)
@@ -31,14 +63,12 @@ Outcomes
 
 *# Part 4*
 
-Options
+Outcomes
 - (Needs Wroth)
   - +1 Martial
   - -10 Piety
 - _
   - +1 Martial
   - -15 Prestige 
-
-### Street Ruffians
 
 ### Drunken Warrior
