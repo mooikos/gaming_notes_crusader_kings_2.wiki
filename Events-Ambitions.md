@@ -11,7 +11,13 @@ Prerequisites
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 *# Part 2*
-- 
+- _
+  - -50 Gold
+  - Wait for 50 days + 10 (?)
+- Retry
+
+*# Part 3*
+
 
 ### Street Ruffians
 
