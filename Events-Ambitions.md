@@ -11,6 +11,8 @@ Prerequisites
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 *# Part 2*
+
+Outcomes
 - _
   - -50 Gold
   - Wait for 50 days + 10 (?)
@@ -18,6 +20,25 @@ Prerequisites
 
 *# Part 3*
 
+Outcomes
+- +1 Martial
+- Wait for 50 days + 10 (?)
+
+*# Part 4*
+
+Outcomes
+- (Needs Wroth)
+  - -15 Prestige
+- _
+  - +1 Martial
+  - Wait for 50 days + 10 (?)
+
+*# Part 5*
+
+Outcomes
+- +15 Prestige
+- +2 Martial
+- Remove Traits: Weak, Feeble
 
 ### Street Ruffians
 
