@@ -43,7 +43,7 @@ Outcomes
 
 Find the events files in:
 - `cd /Users/FIRSTNAME.LASTNAME/Library/Application\ Support/Steam/steamapps/common/Crusader\ Kings\ II/events`
-Copy the the folder and remove any not needed file:
+- Copy the the folder and remove any not needed file:
 ```
 find . -name "*.bak" -type f -delete
 find . -name "*.dds" -type f -delete
