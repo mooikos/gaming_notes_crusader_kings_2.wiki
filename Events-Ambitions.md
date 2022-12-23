@@ -67,7 +67,7 @@ Outcomes
 - +2 Martial
 - Remove Traits: Frail, Weak
 
-# Horsemanship
+### Horsemanship
 
 Prerequisites
 - Ruler, Min Age 16
@@ -147,7 +147,7 @@ Outcomes
   - +1 Martial
   - -15 Prestige
 
-# Training with the Guard
+### Training with the Guard
 
 Prerequisites
 - Ruler, Min Age 16
