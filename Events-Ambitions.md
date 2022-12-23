@@ -139,6 +139,7 @@ Outcomes
 Outcomes
 - +2 Martial
 - +15 Prestige
+- Repeat Part 2
 
 *# Part 4*
 
@@ -146,9 +147,11 @@ Outcomes
 - (Needs Wroth)
   - +1 Martial
   - -10 Piety
+  - Repeat Part 2
 - _
   - +1 Martial
   - -15 Prestige
+  - Repeat Part 2
 
 ### Training with the Guard
 
