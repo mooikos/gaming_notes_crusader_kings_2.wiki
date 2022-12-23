@@ -1,6 +1,6 @@
 # Martial
 
-## Focus: War
+## Focus: War (+3 Martial, +10 Personal Combat Skill)
 
 ### Alexander/Ashoka the Great
 
