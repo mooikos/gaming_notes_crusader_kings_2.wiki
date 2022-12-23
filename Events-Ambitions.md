@@ -12,9 +12,26 @@ Prerequisites
 Outcomes
 - +1 Martial
 
-**Part 2**
+*Part 2*
 
-Prerequisites
+Prerequisites:
+- Min Age 16
+
+Options
+- Wait for 10 days
+  - 50% Part 3
+  - 50% Part 4
+- Finish
+
+*Part 3*
+
+Options
+- (Needs Wroth)
+  - +1 Martial
+  - -10 Piety
+- .
+  - +1 Martial
+  - -15 Prestige 
 
 ### Street Ruffians
 
