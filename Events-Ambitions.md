@@ -13,8 +13,12 @@ Prerequisites
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
 Outcomes
-- Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
-- Wait for 300 days + 1-900 days
+- _
+  - +1 Martial
+- _
+  - +1 Martial
+  - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
+  - Wait for 300 days + 1-900 days
 
 *# Part 2*
 
