@@ -7,7 +7,7 @@
 Prerequisites
 - Ruler, Min Age 16
 - Not: Incapable, Prisoner
-- No Lifestyle Trait OR Martial < 8
+- No Lifestyle Trait OR Martial >= 8
 - Not Already: [Student of Strategy](Modifiers#Student-Of-Strategy), [Adept of Strategy](Modifiers#Adept-Of-Strategy), Strategist
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
@@ -32,7 +32,7 @@ Outcomes
 ### Drunken Warrior
 
 Prerequisites
-- Ruler, Min Age 16
+- Ruler, Min Age 16, Martial < 8
 - Not: Hiding, Incapable, Prisoner (or Other Businesses)
 - Not Completed: [Drunken Warrior](#Drunken-Warrior), [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
@@ -70,7 +70,7 @@ Outcomes
 ### Horsemanship
 
 Prerequisites
-- Ruler, Min Age 16
+- Ruler, Min Age 16, Martial < 8
 - Not: Incapable, Prisoner
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
@@ -81,7 +81,7 @@ Outcomes
 ### Street Ruffians
 
 Prerequisites
-- Ruler, Min Age 16
+- Ruler, Min Age 16, Martial < 8
 - Not: Hiding, Incapable, Prisoner (or Other Businesses)
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
@@ -112,7 +112,7 @@ Outcomes
 ### Toy Army
 
 Prerequisites
-- Ruler, Man
+- Ruler, Man, Martial < 8
 - Not: Hiding, Incapable, Prisoner, Unmarried (or Other Businesses)
 - Not Completed: [Street Ruffians](#Street-Ruffians), [Toy Army](#Toy-Army)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
@@ -150,7 +150,7 @@ Outcomes
 ### Training with the Guard
 
 Prerequisites
-- Ruler, Min Age 16
+- Ruler, Min Age 16, Martial < 8
 - Not: Incapable, Prisoner
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
