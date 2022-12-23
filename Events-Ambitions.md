@@ -38,7 +38,7 @@ Outcomes
 Outcomes
 - +15 Prestige
 - +2 Martial
-- Remove Traits: Weak, Feeble
+- Remove Traits: Frail, Weak
 
 ### Street Ruffians
 
