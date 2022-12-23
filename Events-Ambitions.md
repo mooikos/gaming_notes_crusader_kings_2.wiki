@@ -29,7 +29,7 @@ Options
 - (Needs Wroth)
   - +1 Martial
   - -10 Piety
-- <a>
+- _
   - +1 Martial
   - -15 Prestige 
 
