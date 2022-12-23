@@ -12,7 +12,7 @@ Prerequisites
 Outcomes
 - +1 Martial
 
-*Part 2*
+*# Part 2*
 
 Prerequisites:
 - Min Age 16
@@ -23,13 +23,13 @@ Options
   - 50% Part 4 (Failure)
 - Finish
 
-*Part 3*
+*# Part 3*
 
 Outcomes
 - +2 Martial
 - +15 Prestige
 
-*Part 4*
+*# Part 4*
 
 Options
 - (Needs Wroth)
