@@ -16,7 +16,6 @@ Outcomes
 - _
   - +1 Martial
 - _
-  - +1 Martial
   - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
   - Wait for 300 days + 1-900 days
 
