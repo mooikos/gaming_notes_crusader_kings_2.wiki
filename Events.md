@@ -1,18 +1,3 @@
-# Inspecting
-
-Find the events files in:
-- `cd /Users/FIRSTNAME.LASTNAME/Library/Application\ Support/Steam/steamapps/common/Crusader\ Kings\ II/events`
-Copy the the folder and remove any not needed file:
-```
-find . -name "*.bak" -type f -delete
-find . -name "*.dds" -type f -delete
-find . -name "*.mp3" -type f -delete
-find . -name "*.ogg" -type f -delete
-find . -name "*.png" -type f -delete
-find . -name "*.tga" -type f -delete
-find . -name "*.wav" -type f -delete
-```
-
 # List
 
 - [Ambition](Events-Ambitions)
@@ -46,4 +31,25 @@ Outcomes
 
 *# Part 2*
 ..
+```
+
+# Interesting Official Wiki pages:
+
+- https://ck2.paradoxwikis.com/Console_commands
+- https://ck2.paradoxwikis.com/Event_modding
+- https://ck2.paradoxwikis.com/Scopes
+
+# Inspecting
+
+Find the events files in:
+- `cd /Users/FIRSTNAME.LASTNAME/Library/Application\ Support/Steam/steamapps/common/Crusader\ Kings\ II/events`
+Copy the the folder and remove any not needed file:
+```
+find . -name "*.bak" -type f -delete
+find . -name "*.dds" -type f -delete
+find . -name "*.mp3" -type f -delete
+find . -name "*.ogg" -type f -delete
+find . -name "*.png" -type f -delete
+find . -name "*.tga" -type f -delete
+find . -name "*.wav" -type f -delete
 ```
