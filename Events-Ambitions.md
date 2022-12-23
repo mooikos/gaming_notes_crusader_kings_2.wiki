@@ -19,11 +19,17 @@ Prerequisites:
 
 Options
 - Wait for 10 days
-  - 50% Part 3
-  - 50% Part 4
+  - 50% Part 3 (Success)
+  - 50% Part 4 (Failure)
 - Finish
 
 *Part 3*
+
+Outcomes
+- +2 Martial
+- +15 Prestige
+
+*Part 4*
 
 Options
 - (Needs Wroth)
