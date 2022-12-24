@@ -4,6 +4,8 @@
 
 ### Alexander/Ashoka the Great
 
+*History is a subject that has always fascinated you, and you have spent the last few weeks..*
+
 Prerequisites
 - Ruler, Min Age 16
 - Not: Incapable, Prisoner
