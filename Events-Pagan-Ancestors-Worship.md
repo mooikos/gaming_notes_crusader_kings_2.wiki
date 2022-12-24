@@ -13,3 +13,16 @@ Outcomes
 - (Not: [Dumb Trigger](Triggers#Dumb)) Wisdom
 
 - Wait for 3 days
+
+*(Part 2) You asked your Ancestors for [??]. Now it is time to present your offering - what will..*
+
+Outcomes
+- (Not Trait: (Blinded OR One-Eyed) AND One-Handed AND One-Legged) (Not Trait: Maimed)
+  - +100 Piety
+  - One from Order: One-Eyed, One-Handed, One-Legged
+  - Severely Injured
+- 
+
+
+
+
