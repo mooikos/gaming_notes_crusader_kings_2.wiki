@@ -13,6 +13,12 @@ Either
 - Imbecile
 - Slow
 
+## Ill
+
+Either
+- [Diseases](https://ck2.paradoxwikis.com/Traits#Diseases)
+- [Symptoms](https://ck2.paradoxwikis.com/Traits#Symptoms)
+
 ## Inaccessible
 
 Either
