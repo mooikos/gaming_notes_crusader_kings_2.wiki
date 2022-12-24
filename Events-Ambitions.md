@@ -20,9 +20,7 @@ Outcomes
   - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
   - Wait for 300 days + 1-900 days
 
-*# Part 2*
-
-*After many months studying the campaigns of Alexander the Great you have acquired many..*
+*(Part 2) After many months studying the campaigns of Alexander the Great you have acquired many..*
 
 Outcomes
 - (Needs [Student of Strategy](Modifiers#Student-Of-Strategy))
@@ -45,7 +43,9 @@ Prerequisites
 - Not Completed: [Drunken Warrior](#Drunken-Warrior)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
-*# Part 2*
+*(Part 2) After a long search you find the fabled warrior you had been looking for at a local inn. Reeking..*
+
+*As the old man struggles to recover from his hangover, you explain, in a quiet voice, your quest to..*
 
 Outcomes
 - _
@@ -53,13 +53,13 @@ Outcomes
   - Wait for 50 days + 1-10 days
 - Retry
 
-*# Part 3*
+*(Part 3) The old warrior from the east has settled down in your castle, and your training is proceeding well..*
 
 Outcomes
 - +1 Martial
 - Wait for 50 days + 1-10 days
 
-*# Part 4*
+*(Part 4) You take a boat trip with your old warrior teacher on a nearby lake. As he fishes..*
 
 Outcomes
 - (Needs Wroth)
@@ -68,7 +68,7 @@ Outcomes
   - +1 Martial
   - Wait for 50 days + 1-10 days
 
-*# Part 5*
+*(Part 5) As dusk falls after an intense day of sparring, you watch the setting sun from the castle ramparts..*
 
 Outcomes
 - +15 Prestige
@@ -101,24 +101,16 @@ Outcomes
 - _
   - (if Pacifist) -20 Piety
   - 50% Part 2 (Success)
+    - +2 Martial
+    - +15 Prestige
   - 50% Part 3 (Failure)
+    - (Needs Cruel)
+      - +1 Martial
+      - -10 Piety
+    - _
+      - +1 Martial
+      - +15 Prestige
 - Finish
-
-*# Part 2*
-
-Outcomes
-- +2 Martial
-- +15 Prestige
-
-*# Part 3*
-
-Outcomes
-- (Needs Cruel)
-  - +1 Martial
-  - -10 Piety
-- _
-  - +1 Martial
-  - +15 Prestige
 
 ### Toy Army
 
@@ -133,7 +125,9 @@ Prerequisites
 Outcomes
 - +1 Martial
 
-*# Part 2*
+*(Part 2) You have learned of other enthusiasts in [Root.Location.GetName] who share your interest..*
+
+*You make your way to the small hovel where the gaming enthusiasts have gathered. Your bodyguards kick..*
 
 Prerequisites:
 - Min Age 16
@@ -144,14 +138,14 @@ Outcomes
   - 50% Part 4 (Failure)
 - Finish
 
-*# Part 3*
+*(Part 3) As your armored guards stand at silent attention along the walls of the hut, you do battle..*
 
 Outcomes
 - +2 Martial
 - +15 Prestige
 - Repeat Part 2
 
-*# Part 4*
+*(Part 4) As your armored guards stand at silent attention along the walls of the hut, you do battle..*
 
 Outcomes
 - (Needs Wroth)
