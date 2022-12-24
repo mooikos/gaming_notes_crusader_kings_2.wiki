@@ -4,6 +4,9 @@
 - +1 Martial
 - +1 Stewardship
 
+## Blessing of Health
+- +2 Health
+
 ## Strategic Innovation
 - +4 Martial
 
