@@ -22,6 +22,8 @@ Outcomes
 
 *# Part 2*
 
+*After many months studying the campaigns of Alexander the Great you have acquired many..*
+
 Outcomes
 - (Needs [Student of Strategy](Modifiers#Student-Of-Strategy))
   - Remove Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
