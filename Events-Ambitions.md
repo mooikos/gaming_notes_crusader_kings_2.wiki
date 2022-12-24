@@ -35,6 +35,8 @@ Outcomes
 
 ### Drunken Warrior
 
+*It is rumored that a great warrior from the distant east is currently passing through..*
+
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
 - Not: Hiding, Incapable, Prisoner (or Other Businesses)
@@ -73,6 +75,8 @@ Outcomes
 
 ### Horsemanship
 
+*You have been studying the art of mounted combat under the tutelage of a skilled local..*
+
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
 - Not: Incapable, Prisoner
@@ -82,6 +86,8 @@ Outcomes
 - +1 Martial
 
 ### Street Ruffians
+
+*As you make your way home late one night escorted by your bodyguard, you run..*
 
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
@@ -113,6 +119,8 @@ Outcomes
   - +15 Prestige
 
 ### Toy Army
+
+*The art of leading men into battle has always fascinated you. To study this critical..*
 
 Prerequisites
 - Ruler, Man, Martial < 8
@@ -154,6 +162,8 @@ Outcomes
   - Repeat Part 2
 
 ### Training with the Guard
+
+*You have decided to join your personal guard in their daily training regimen at dawn. Things were..*
 
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
