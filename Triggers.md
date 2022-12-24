@@ -2,12 +2,14 @@
 
 ## Dumb
 
+Either
 - Dull
 - Imbecile
 - Slow
 
 ## Inaccessible
 
+Either
 - Holding Great Tribal Festival
 - Modifier: Doing Penance
 - Modifier: In Meditation
@@ -23,3 +25,18 @@
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Unimportant
+
+None of
+- Claims
+- Council Member
+- Elder
+- Eternal Life Mystic
+- Immortal
+- Landed
+- Married
+- Minor Title
+- Noble of Dynasty with other Members
+- Trait: Horse
+- Modifier: In Seclusion
+- (if from AI): Consorts, Close Relatives, Friends, Lovers, Rivals,
