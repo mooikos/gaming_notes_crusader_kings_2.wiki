@@ -65,6 +65,10 @@ Outcomes
 - Relationships (Limb / Human / Big / Small)
   - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
   - 15% / 15% / 15% / 5%  : Wait for 100 days TOG.7020
+    - Find or [Create Lover]()
+      - Man/Women based on [Prefers Men Trigger](Triggers#Prefers-Men)
+      - Adult, 
+      - Not: Incapable Trait, [is_close_relative](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), Prisoner
   - 15% / 15% / 15% / 5%  : Wait for 150 days TOG.7021
   - 10% / 10% / 20% / 10% : Wait for 300 days TOG.7022
   - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
