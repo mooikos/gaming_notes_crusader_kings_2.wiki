@@ -9,9 +9,9 @@ Either
 ## Dumb
 
 Either
-- Dull
-- Imbecile
-- Slow
+- Trait: Dull
+- Trait: Imbecile
+- Trait: Slow
 
 ## Ill
 
@@ -40,15 +40,15 @@ Either
 ## Smart
 
 Either
-- Genius
-- Quick
-- Shrewd
+- Trait: Genius
+- Trait: Quick
+- Trait: Shrewd
 
 ## Strong
 
 Either
-- Robust
-- Strong
+- Trait: Robust
+- Trait: Strong
 
 ## Unimportant
 
@@ -64,4 +64,10 @@ None of
 - Noble of Dynasty with other Members
 - Trait: Horse
 - Modifier: In Seclusion
-- (if from AI): Consorts, Close Relatives, Friends, Lovers, Rivals,
+- (if from AI): Consorts, Close Relatives, Friends, Lovers, Rivals
+
+## Weak
+
+Either
+- Trait: Feeble
+- Trait: Weak
