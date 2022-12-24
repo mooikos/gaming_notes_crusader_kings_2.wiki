@@ -41,13 +41,19 @@ Outcomes
 *You placed the delicate little idol on the offering stone and paid your respect to your..*
 
 Outcomes
-- Health
-  - Limb / Human / Big / Small
-    - 10% / 5% / 1% / ~1% : Wait for 30 days TOG.7010
-    - 15% / 10% / 1% / ~1% : Wait for 300 days TOG.7011 (should gain Trait: Robust)
-    - 30% / 30% / 50% / ~30% : Wait for 200 days TOG.7012
-    - 5% / 5% / 10% / ~30% : Wait for 150 days TOG.7013
-    - 35% / 30% / 50% / ~40% : Nothing
-
+- Health (Limb / Human / Big / Small)
+  - 10% / ~5%  / 1%  / ~1% : Wait for 30 days TOG.7010
+  - 15% / ~10% / 1%  / ~1% : Wait for 300 days TOG.7011 (should gain Trait: Robust)
+  - 30% / ~30% / 50% / ~30% : Wait for 200 days TOG.7012
+  - 5%  / ~5%  / 10% / ~30% : Wait for 150 days TOG.7013
+  - 35% / ~30% / 50% / ~40% : Nothing
+- Relationships (Limb / Human / Big / Small)
+  - 10% / 10% / 1% / ~1% : Wait for 350 days TOG.7024
+  - 15% / 15% / 15% / ~1% : Wait for 100 days TOG.7020
+  - 15% / 15% / 15% / ~30% : Wait for 150 days TOG.7021
+  - 10% / 10% / 20% / ~30% : Wait for 300 days TOG.7022
+  - 10% / 10% / 15% / ~30% : Wait for 100 days TOG.7025
+  - 5% / 5% / 10% / ~30% : Wait for 150 days TOG.7026
+  - 35% / 35% / 35% / ~40% : Nothing
 
 
