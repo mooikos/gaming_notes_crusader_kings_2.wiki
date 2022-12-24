@@ -22,7 +22,32 @@ Outcomes
   - One from Order: One-Eyed, One-Handed, One-Legged
   - Severely Injured
 - (if (Have Prisoner AND Prisoner Age >= 12) OR ([Unimportant Trigger](Triggers#Unimportant) Courtier AND Courtier Age >= 12))
+  - +60 Piety
+  - Prison or Courtier dies
+- _
+  - -1 x Yearly Income Gold
+  - +40 Piety
+- _
+  - -5 Gold
+  - +10 Piety
+- Wait for 3 days
 
+*(Part 3) You lay down on the offering stone, bracing yourself for the ritual..*
+
+*The offering struggled violently when the [Root.Religion.GetPriestTitle] and her disciples..*
+
+*Together with the [Root.Religion.GetPriestTitle] and her disciples you placed a great bounty..*
+
+*You placed the delicate little idol on the offering stone and paid your respect to your..*
+
+Outcomes
+- Health
+  - Limb / Human / Big / Small
+    - 10% / 5% / 1% / ~1% : Wait for 30 days TOG.7010
+    - 15% / 10% / 1% / ~1% : Wait for 300 days TOG.7011 (should gain Trait: Robust)
+    - 30% / 30% / 50% / ~30% : Wait for 200 days TOG.7012
+    - 5% / 5% / 10% / ~30% : Wait for 150 days TOG.7013
+    - 35% / 30% / 50% / ~40% : Nothing
 
 
 
