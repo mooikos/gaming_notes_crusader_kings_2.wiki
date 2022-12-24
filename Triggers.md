@@ -37,6 +37,12 @@ Either
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Prefers Men
+
+Either
+- Female AND Not Trait: Homosexual
+- Male AND Trait: Homosexual
+
 ## Smart
 
 Either
