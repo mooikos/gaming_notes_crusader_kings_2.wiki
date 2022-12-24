@@ -10,6 +10,6 @@ Outcomes
 - (Not: Cruel) Relationships
 - (Not: Craven) War
 - (Not: Nomadic) Prosperity
-- (Not: [Dumb](Triggers#Dumb)) Wisdom
+- (Not: [Dumb Trigger](Triggers#Dumb)) Wisdom
 
 - Wait for 3 days
