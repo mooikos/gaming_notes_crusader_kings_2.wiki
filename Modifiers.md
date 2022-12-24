@@ -7,6 +7,10 @@
 ## Blessing of Health
 - +2 Health
 
+## Invigorated
+- +0.5 Health
+- +0.1 Fertility
+
 ## Strategic Innovation
 - +4 Martial
 
