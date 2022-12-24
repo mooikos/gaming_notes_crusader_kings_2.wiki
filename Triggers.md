@@ -32,6 +32,12 @@ Either
 - Quick
 - Shrewd
 
+## Strong
+
+Either
+- Robust
+- Strong
+
 ## Unimportant
 
 None of
