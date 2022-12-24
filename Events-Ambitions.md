@@ -129,7 +129,7 @@ Outcomes
 
 *You make your way to the small hovel where the gaming enthusiasts have gathered. Your bodyguards kick..*
 
-Prerequisites:
+Prerequisites
 - Min Age 16
 
 Outcomes
