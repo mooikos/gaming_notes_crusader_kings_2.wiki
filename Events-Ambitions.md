@@ -39,7 +39,7 @@ Outcomes
 
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
-- Not: Hiding, Incapable, Prisoner, [Trigger Inaccessible](Triggers#Inaccessible)
+- Not: Hiding, Incapable, Prisoner, [Inaccessible Trigger](Triggers#Inaccessible)
 - Not Completed: [Drunken Warrior](#Drunken-Warrior)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
@@ -93,7 +93,7 @@ Outcomes
 
 Prerequisites
 - Ruler, Min Age 16, Martial < 8
-- Not: Hiding, Incapable, Prisoner, [Trigger Inaccessible](Triggers#Inaccessible)
+- Not: Hiding, Incapable, Prisoner, [Inaccessible Trigger](Triggers#Inaccessible)
 - Not Completed: [Street Ruffians](#Street-Ruffians)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
@@ -118,7 +118,7 @@ Outcomes
 
 Prerequisites
 - Ruler, Man, Martial < 8
-- Not: Hiding, Incapable, Prisoner, Unmarried, [Trigger Inaccessible](Triggers#Inaccessible)
+- Not: Hiding, Incapable, Prisoner, Unmarried, [Inaccessible Trigger](Triggers#Inaccessible)
 - Not Completed: [Toy Army](#Toy-Army)
 - Not in Progress: [Drunken Warrior](#Drunken-Warrior), [Toy Army](#Toy-Army)
 
