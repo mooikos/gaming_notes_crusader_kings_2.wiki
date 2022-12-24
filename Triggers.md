@@ -25,6 +25,13 @@ Either
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Smart
+
+Either
+- Genius
+- Quick
+- Shrewd
+
 ## Unimportant
 
 None of
