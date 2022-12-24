@@ -1,4 +1,4 @@
-# List
+# Characters
 
 ## Adept of Strategy
 - +1 Martial
@@ -9,3 +9,13 @@
 
 ## Student of Strategy
 - +1 Martial
+
+# Map
+
+## Minor/Significant/Sever Depopulation
+
+- -0.20/-0.40/-0.60 Castle Tax, City Tax, Temple Tax, Trade Post
+- Disease Resistance
+- Garrison Size
+- Levy Size
+- Supply Limit
