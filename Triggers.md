@@ -10,10 +10,10 @@
 
 - Holding Great Tribal Festival
 - Modifier: Doing Penance
-- Modifier: Meditation
-- Modifier: Mother Minor Rest
-- Modifier: Out Traveling
-- Modifier: Seclusion
+- Modifier: In Meditation
+- Modifier: On a Journey
+- Modifier: Pregnancy
+- Modifier: Secluded with Courtiers
 - Trait: Hajj
 - Trait: Hiding
 - Trait: Indian Pilgrimage
