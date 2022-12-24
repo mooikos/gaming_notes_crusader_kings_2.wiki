@@ -1,5 +1,11 @@
 # List
 
+## Disease
+
+Either
+- [Diseases](https://ck2.paradoxwikis.com/Traits#Diseases)
+- Trait: Lover's Pox
+
 ## Dumb
 
 Either
