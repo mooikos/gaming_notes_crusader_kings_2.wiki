@@ -25,4 +25,4 @@ Chance
   - `none` => Disabled
 
 Outcomes
-- add_symptom_effect
+- add_symptom_effect (will do it when needed)
