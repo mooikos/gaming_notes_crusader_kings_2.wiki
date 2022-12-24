@@ -17,11 +17,11 @@ Outcomes
 *(Part 2) You asked your Ancestors for [??]. Now it is time to present your offering - what will..*
 
 Outcomes
-- (Not Trait: (Blinded OR One-Eyed) AND One-Handed AND One-Legged) (Not Trait: Maimed)
+- (Not Trait: ((Blinded OR One-Eyed) AND One-Handed AND One-Legged) OR Maimed)
   - +100 Piety
   - One from Order: One-Eyed, One-Handed, One-Legged
   - Severely Injured
-- 
+- (if (Have Prisoner AND Prisoner Age >= 12) OR ([Unimportant Trigger](Triggers#Unimportant) Courtier AND Courtier Age >= 12))
 
 
 
