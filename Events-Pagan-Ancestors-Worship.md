@@ -41,19 +41,42 @@ Outcomes
 *You placed the delicate little idol on the offering stone and paid your respect to your..*
 
 Outcomes
-- Health (Limb / Human / Big / Small)
-  - 10% / ~5%  / 1%  / ~1% : Wait for 30 days TOG.7010
-  - 15% / ~10% / 1%  / ~1% : Wait for 300 days TOG.7011 (should gain Trait: Robust)
-  - 30% / ~30% / 50% / ~30% : Wait for 200 days TOG.7012
-  - 5%  / ~5%  / 10% / ~30% : Wait for 150 days TOG.7013
-  - 35% / ~30% / 50% / ~40% : Nothing
+- Health (Limb / Human / Big / Small "Weights")
+  - 10% / 5%  / 1%  / 1%  : Wait for 30 days TOG.7010
+  - 15% / 10% / 1%  / 1%  : Wait for 300 days TOG.7011 (Not [Strong Trigger](Triggers#Strong))
+  - 30% / 30% / 50% / 30% : Wait for 200 days TOG.7012
+  - 5%  / 5%  / 10% / 30% : Wait for 150 days TOG.7013
+  - 35% / 30% / 50% / 40% : Nothing
 - Relationships (Limb / Human / Big / Small)
-  - 10% / 10% / 1% / ~1% : Wait for 350 days TOG.7024
-  - 15% / 15% / 15% / ~1% : Wait for 100 days TOG.7020
-  - 15% / 15% / 15% / ~30% : Wait for 150 days TOG.7021
-  - 10% / 10% / 20% / ~30% : Wait for 300 days TOG.7022
-  - 10% / 10% / 15% / ~30% : Wait for 100 days TOG.7025
-  - 5% / 5% / 10% / ~30% : Wait for 150 days TOG.7026
-  - 35% / 35% / 35% / ~40% : Nothing
+  - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
+  - 15% / 15% / 15% / 5%  : Wait for 100 days TOG.7020
+  - 15% / 15% / 15% / 5%  : Wait for 150 days TOG.7021
+  - 10% / 10% / 20% / 10% : Wait for 300 days TOG.7022
+  - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
+  - 5%  / 5%  / 10% / 20% : Wait for 150 days TOG.7026
+  - 35% / 35% / 35% / 35% : Nothing
+- War (Limb / Human / Big / Small)
+  - 15% / 10% / 5%  / 1%  : Wait for 150 days TOG.7035
+  - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7034
+  - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7030
+  - 15% / 10% / 5%  / 5%  : Wait for 360 days TOG.7011 (Not [Strong Trigger](Triggers#Strong))
+  - 10% / 10% / 20% / 15% : Wait for 360 days TOG.7032 (if [can_have_more_leadership_traits](https://ck2.paradoxwikis.com/Conditions))
+  - 5%  / 5%  / 10% / 15% : Wait for 100 days TOG.7033
+  - 35% / 35% / 35% / 35% : Nothing
+- Prosperity (Limb / Human / Big / Small)
+  - 1%  / 5%  / 5%  / 1%  : Wait for 500 days
+    - (if Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation)) TOG.7044
+    - (Not Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation)) TOG.7040
+  - 15% / 15% / 15% / 5%  : Wait for 100 days TOG.7041
+  - 10% / 15% / 15% / 10% : Wait for 100 days TOG.7042
+  - 5%  / 5%  / 10% / 10% : Wait for 300 days TOG.7043
+  - 20% / 35% / 35% / 20% : Nothing
+- Wisdom (Limb / Human / Big / Small)
+  - 10% / 5%  / 1%  / 1%  : Wait for 400 days TOG.7050 (Not [Smart Trigger](Triggers#Smart))
+  - 15% / 15% / 15% / 5%  : Wait for 200 days TOG.7051
+  - 15% / 15% / 15% / 5%  : Wait for 300 days TOG.7054
+  - 5%  / 10% / 20% / 10% : Wait for 300 days TOG.7052
+  - 3%  / 5%  / 10% / 10% : Wait for 200 days TOG.7053 (Not [Dumb Trigger](Triggers#Dumb))
+  - 20% / 35% / 35% / 20% : Nothing
 
 
