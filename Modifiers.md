@@ -12,7 +12,7 @@
 
 # Map
 
-## Minor/Significant/Sever Depopulation
+## Minor/Significant/Severe Depopulation
 
 - -0.20/-0.40/-0.60 Castle Tax, City Tax, Temple Tax, Trade Post
 - Disease Resistance
