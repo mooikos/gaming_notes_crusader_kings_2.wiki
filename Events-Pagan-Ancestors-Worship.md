@@ -64,12 +64,14 @@ Outcomes
   - 35% / 30% / 50% / 40% : Nothing
 - Relationships (Limb / Human / Big / Small)
   - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
-  - 15% / 15% / 15% / 5%  : Wait for 100 days TOG.7020
-    - Find or [Create Lover]()
-      - Man/Women based on [Prefers Men Trigger](Triggers#Prefers-Men)
-      - Adult, 
+  - 15% / 15% / 15% / 5%  : Wait for 100 days
+    - Find or [Create Lover](Characters-Generation#Lovers) Courtier
+      - [is_adult](https://ck2.paradoxwikis.com/Conditions) Man/Women based on [Prefers Men Trigger](Triggers#Prefers-Men)
       - Not: Incapable Trait, [is_close_relative](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), Prisoner
+    - Lover Add Trait: Homosexual
+    - (if Lover is Woman) 50% Pregnancy
   - 15% / 15% / 15% / 5%  : Wait for 150 days TOG.7021
+    - 
   - 10% / 10% / 20% / 10% : Wait for 300 days TOG.7022
   - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
   - 5%  / 5%  / 10% / 20% : Wait for 150 days TOG.7026
