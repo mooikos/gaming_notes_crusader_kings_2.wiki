@@ -42,10 +42,25 @@ Outcomes
 
 Outcomes
 - Health (Limb / Human / Big / Small "Weights")
-  - 10% / 5%  / 1%  / 1%  : Wait for 30 days TOG.7010
-  - 15% / 10% / 1%  / 1%  : Wait for 300 days TOG.7011 (Not [Strong Trigger](Triggers#Strong))
-  - 30% / 30% / 50% / 30% : Wait for 200 days TOG.7012
-  - 5%  / 5%  / 10% / 30% : Wait for 150 days TOG.7013
+  - 10% / 5%  / 1%  / 1%  : Wait for 30 days
+    - (if [Disease Trigger](Triggers#Disease))
+      - *I am sick, I know I am. Yet my physician has been struck dumb by how much..*
+      - Remove all [Diseases](https://ck2.paradoxwikis.com/Traits#Diseases)
+    - (Not [Disease Trigger](Triggers#Disease))
+      - *It is impossible to prove, but I do think I feel slightly better than usual..*
+      - Add Permanent Modifier: [Blessing of Health](Modifiers#Blessing-of-Health)
+  - 15% / 10% / 1%  / 1%  : Wait for 300 days (Not [Strong Trigger](Triggers#Strong))
+    - *I am not sure that athleticism runs in my family, but it never hurts to try a little. However..*
+    - Add Trait: Robust
+    - Remove Trait: Weak
+    - Remove Trait: Feeble
+  - 30% / 30% / 50% / 30% : Wait for 200 days
+    - *I guess it could be the nettle soup I've started eating lately, or the recent good weather..*
+    - Add Modifier: [Invigorated](Modifiers#Invigorated) for 10 years
+  - 5%  / 5%  / 10% / 30% : Wait for 150 days
+    - *Ever since I begged the Ancestors to aid me with my failing health, I have been feeling..*
+    - Wait for 20 days
+      - [Meta Ill Event](Events-Health#Meta-Ill) 
   - 35% / 30% / 50% / 40% : Nothing
 - Relationships (Limb / Human / Big / Small)
   - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
