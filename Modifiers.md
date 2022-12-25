@@ -4,6 +4,9 @@
 - +1 Martial
 - +1 Stewardship
 
+## Bad Person
+- -1 Diplomacy
+
 ## Blessing of Health
 - +2 Health
 
