@@ -28,5 +28,25 @@ Outcomes
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
     - Wait for 35 days + 1-30 days
       - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
+- (If: [Dumb Trigger](Triggers#Dumb))
+  - _
+
+# Owl Dies! Decide on Funeral
+
+*My magnificent pet owl has finally taken her last breath. Although I have been her guardian..*
+
+*My owl won't wake up. They tell me she has moved on to the next world, but why would she not..*
+
+Outcomes
+- Remove [Pet Owl Modifier](Modifiers#Pet-Owl)
 - (Not: [Dumb Trigger](Triggers#Dumb))
+  - _
+  - _
+- (If: Lunatic Trait OR Possessed Trait)
+  - 80%: Nothing
+    - *A servant gasps as I throw myself from the balcony. Wind in my hair, I soar through the..*
+  - 20%
+    - *A servant gasps as I step off from the balcony. He does not know I can fly! The air caresses..*
+    - Death!!
+- (If: [Dumb Trigger](Triggers#Dumb))
   - _
