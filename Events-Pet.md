@@ -10,23 +10,18 @@ Prerequisites
 Outcomes
 - Remove [Pet Best Friend Modifier](Modifiers#Pet-Best-Friend)
 - Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
+- (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
+  - Wait for 35 days + 1-30 days
+    - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
 - (Not: [Dumb Trigger](Triggers#Dumb))
-  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
-      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
+  - _
 - (Not: [Dumb Trigger](Triggers#Dumb))
   - -0.6 x Annual Income Gold
   - (If: Greedy Trait)
     - Remove Trait: Greedy
   - (Not: Charitable Trait OR Greedy Trait)
     - Add Trait: Charitable
-  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
-      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
 - (If: Lunatic Trait OR Possessed Trait)
   - *The guard nods hesitantly and somewhat sullenly walks away. "Don't argue!" I yell..*
-  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
-      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
 - (Not: [Dumb Trigger](Triggers#Dumb))
   - _
