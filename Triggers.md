@@ -38,6 +38,8 @@ Either
 - Trait: Travelling
 
 ## Omen Relationship
+
+Either
 - Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
 - Modifier: [Pleasing Vision](Modifiers#Pleasing-Vision)
 
@@ -46,6 +48,14 @@ Either
 Either
 - Female AND Not Trait: Homosexual
 - Male AND Trait: Homosexual
+
+## Seer
+
+Either
+- Modifier: [Aspiring Seer](Modifiers#Aspiring-Seer)
+- Modifier: [Confident Seer](Modifiers#Confident-Seer)
+- Modifier: [Distraught Seer](Modifiers#Distraught-Seer)
+- Modifier: [Hesitant Seer](Modifiers#Hesitant-Seer)
 
 ## Smart
 
