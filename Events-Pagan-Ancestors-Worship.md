@@ -63,7 +63,9 @@ Outcomes
       - [Meta Ill Event](Events-Health#Meta-Ill) 
   - 35% / 30% / 50% / 40% : Nothing
 - Relationships (Limb / Human / Big / Small)
-  - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
+  - 10% / 10% / 1%  / 1%  : Wait for 350 days
+    - *Recently I have felt as if I have gained a totally new understanding of my people. What drives..*
+    - Add [Respected by the People Modifier](Modifiers#Respected-by-the-People) permanent
   - 15% / 15% / 15% / 5%  : Wait for 100 days
     - *I don't know why I have never noticed [ancestors_lover.GetTitledFirstName] before. In fact, I have..*
     - Find or [Create Lover](Characters-Generation#Lover) Courtier
@@ -82,6 +84,15 @@ Outcomes
     - *I've been thinking a lot about my Ancestors lately and I'm reminded by the elusive nature of friendships..*
     - Add [Good Listener Modifier](Modifiers#Good-Listener) for 10 years
   - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
+    - *Recently this gorgeous black and white cat has been following me around everywhere. It seems..*
+    - (Not [Pet Cat Modifier](Modifiers#Pet-Cat)
+      - Add [Pet Cat Modifier](Modifiers#Pet-Cat) permanent
+      - Wait for 3000 days + 1-2000 days
+        - [Cat Dies! Decide on Funeral Event](Events-Pet#Cat-Dies-Decide-on-Funeral)
+      - Wait for 30 + 1-100 days
+        - 77861
+    - _
+      - Add [Bad Person Modifier](Modifiers#Bad-Person) for 1 year
   - 5%  / 5%  / 10% / 20% : Wait for 150 days
     - *Did [ancestors_rival.GetTitledFirstName] always bug me like this? Not only does [ancestors_rival.GetSheHe] constantly..*
     - Find or [Create Rival](Characters-Generation#Rival) Courtier
