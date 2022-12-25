@@ -54,7 +54,7 @@
 - +0.5 Health
 - +0.1 Fertility
 
-## Opinion Loyal/Trusted Servant
+## Loyal/Trusted Servant
 - +50 Opinion for 100 years
 - [obidient](https://ck2.paradoxwikis.com/Conditions)
 
