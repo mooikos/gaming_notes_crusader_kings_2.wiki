@@ -17,6 +17,10 @@
 - +0.5 Health
 - +0.1 Fertility
 
+## Pet Best Friend
+- +1 Diplomacy
+- +1 Intrigue
+
 ## Pet Cat
 - +1 Health
 - +1 Intrigue
