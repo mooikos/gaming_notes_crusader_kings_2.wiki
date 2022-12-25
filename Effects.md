@@ -33,7 +33,7 @@
   - Add Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
   - +250 Prosperity
 - (Not Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))Prosperity))
-  - Add Modifier: [Booming- Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - Add Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
   - +500 Prosperity
 
 # Remove Scrying Omen
