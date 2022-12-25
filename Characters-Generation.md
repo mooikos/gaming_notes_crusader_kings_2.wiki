@@ -27,3 +27,15 @@
 
 - (?) Random Traits
 - No Dynasty
+
+# Wise Ancestors
+
+- Gender: Female
+- Age: 32
+- (?) Random Traits
+- No Dynasty
+- Add Trait: Genius
+- Add Trait: Mastermind Theologian
+- Add Trait: Mystic
+- Remove Trait: Dull
+- Remove Trait: Imbecile
