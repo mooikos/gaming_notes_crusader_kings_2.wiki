@@ -72,6 +72,10 @@
 - +1 Health
 - +1 Intrigue
 
+## Pet Hunting Dog
+- +1 Health
+- +1 Diplomacy
+
 ## Pet Owl
 - +1 Health
 - +1 Learning
