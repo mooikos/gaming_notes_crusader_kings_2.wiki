@@ -18,8 +18,8 @@ Prerequisites
 - Prerequisite 2
 
 Outcomes
-- (Needs Trait)
-  - (if Trait) Outcome 1
+- (Needs Trait) / (if Trait)
+  - (if Trait) Outcome 1 for X days / permanent
   - Outcome 2
 - _
   - Outcome 3
