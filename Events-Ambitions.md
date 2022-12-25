@@ -17,7 +17,7 @@ Outcomes
 - _
   - +1 Martial
 - _
-  - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
+  - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy) permanent
   - Wait for 300 days + 1-900 days
 
 *(Part 2) After many months studying the campaigns of Alexander the Great you have acquired many..*
@@ -25,13 +25,13 @@ Outcomes
 Outcomes
 - (Needs [Student of Strategy](Modifiers#Student-Of-Strategy))
   - Remove Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy)
-  - Add Modifier: [Adept of Strategy](Modifiers#Adept-Of-Strategy)
+  - Add Modifier: [Adept of Strategy](Modifiers#Adept-Of-Strategy) permanent
 - (Need No Lifestyle Trait) (Needs [Adept of Strategy](Modifiers#Adept-Of-Strategy))
   - Add Trait: Strategist
 - (Needs [Adept of Strategy](Modifiers#Adept-Of-Strategy))
   - +25 Prestige
 - (Need Strategist)
-  - Add Modifier: [Strategic Innovation](Modifiers#Strategic-Innovation) (1095 days)
+  - Add Modifier: [Strategic Innovation](Modifiers#Strategic-Innovation) for 1095 days
 
 ### Drunken Warrior
 
