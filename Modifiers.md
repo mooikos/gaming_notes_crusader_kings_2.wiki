@@ -22,12 +22,19 @@
 - +1 Stewardship
 - +0.05 Prestige Monthly
 
+## Distraught Seer
+- -1 Learning
+- -0.05 Prestige Monthly
+
 ## Distressing Vision
 - -1 Diplomacy
 - 0.1 Fertility
 
 ## Good Listener
 - +2 Diplomacy
+
+## Hesitant Seer
+- +1 Learning
 
 ## Invigorated
 - +0.5 Health
