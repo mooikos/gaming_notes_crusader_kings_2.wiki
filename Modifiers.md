@@ -4,11 +4,23 @@
 - +1 Martial
 - +1 Stewardship
 
+## Aspiring Seer
+- +1 Diplomacy
+- +1 Learning
+
 ## Bad Person
 - -1 Diplomacy
 
 ## Blessing of Health
 - +2 Health
+
+## Confident Seer
+- +1 Diplomacy
+- +1 Intrigue
+- +1 Learning
+- +1 Martial
+- +1 Stewardship
+- +0.05 Prestige Monthly
 
 ## Distressing Vision
 - -1 Diplomacy
