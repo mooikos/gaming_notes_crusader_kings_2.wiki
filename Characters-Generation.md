@@ -7,3 +7,8 @@
 
 - (?) Random Traits
 - No Dynasty
+
+# Rival
+
+- (?) Random Traits
+- No Dynasty
