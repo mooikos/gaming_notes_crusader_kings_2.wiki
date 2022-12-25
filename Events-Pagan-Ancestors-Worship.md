@@ -143,16 +143,35 @@ Outcomes
   - 10% / 15% / 15% / 10% : Wait for 100 days
     - *Recently I have had good fortune and made quite a few bargains. At first, it was only..*
     - Add Modifier: [Bargainer](Modifiers#Bargainer) for 10 years
-  - 5%  / 5%  / 10% / 10% : Wait for 300 days TOG.7043
+  - 5%  / 5%  / 10% / 10% : Wait for 300 days
     - *One of my subjects realized that I have been overtaxing everyone for quite some time, and now..*
     - Add Modifier: [Overtaxed Subjects](Modifiers#Overtaxed-Subjects) for 5 years
   - 20% / 35% / 35% / 20% : Nothing
 - Wisdom (Limb / Human / Big / Small)
-  - 10% / 5%  / 1%  / 1%  : Wait for 400 days TOG.7050 (Not: [Smart Trigger](Triggers#Smart))
-  - 15% / 15% / 15% / 5%  : Wait for 200 days TOG.7051
-  - 15% / 15% / 15% / 5%  : Wait for 300 days TOG.7054
-  - 5%  / 10% / 20% / 10% : Wait for 300 days TOG.7052
-  - 3%  / 5%  / 10% / 10% : Wait for 200 days TOG.7053 (Not: [Dumb Trigger](Triggers#Dumb))
+  - 10% / 5%  / 1%  / 1%  : Wait for 400 days (Not: [Smart Trigger](Triggers#Smart))
+    - *I have been contemplating the tales of my Ancestors. I am more than a little impressed by..*
+    - Add Trait: Shrewd
+    - Remove Trait: Dull
+    - Remove Trait: Imbecile
+    - Remove Trait: Slow
+  - 15% / 15% / 15% / 5%  : Wait for 200 days
+    - *An intriguing woman by the name of [ancestors_wise_woman.GetFirstName] recently joined my court. I could tell..*
+    - Create [Wise](Characters Generation#Wise-Ancestors)
+    - Add Modifier to Wise: [Loyal/Trusted Servant](Modifiers#LoyalTrusted-Servant)
+  - 15% / 15% / 15% / 5%  : Wait for 300 days
+    - *I enter my study only to find a stunning owl perched on my window sill. It observes me with..*
+    - Add Modifier: [Pet Owl](Modifiers#Pet-Owl) permanently
+    - Wait for 3500 days + 1-2000 days
+      - [Owl Dies! Decide on Funeral Event](Events-Pet#Owl-Dies-Decide-on-Funeral)
+  - 5%  / 10% / 20% / 10% : Wait for 300 days
+    - *I know that my Ancestors always valued a wise and sharp mind, so I have decided..*
+    - Add Modifier: [New Insights](Modifiers#New-Insights) for 10 years
+  - 3%  / 5%  / 10% / 10% : Wait for 200 days (Not: [Dumb Trigger](Triggers#Dumb))
+    - *During the last few weeks, I have been studying the tales of my Ancestors with the aid..*
+    - (If Trait: Shrewd)
+      - Remove Trait: Shrewd
+    - (Not Trait: Shrewd)
+      - Add Trait: Dull
   - 20% / 35% / 35% / 20% : Nothing
 
 
