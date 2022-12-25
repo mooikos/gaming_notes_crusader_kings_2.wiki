@@ -83,7 +83,7 @@ Outcomes
   - 10% / 10% / 20% / 10% : Wait for 300 days
     - *I've been thinking a lot about my Ancestors lately and I'm reminded by the elusive nature of friendships..*
     - Add [Good Listener Modifier](Modifiers#Good-Listener) for 10 years
-  - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
+  - 10% / 10% / 15% / 20% : Wait for 100 days
     - *Recently this gorgeous black and white cat has been following me around everywhere. It seems..*
     - (Not: [Pet Cat Modifier](Modifiers#Pet-Cat)
       - Add [Pet Cat Modifier](Modifiers#Pet-Cat) permanent
@@ -100,25 +100,52 @@ Outcomes
     - Add Rival
   - 35% / 35% / 35% / 35% : Nothing
 - War (Limb / Human / Big / Small)
-  - 15% / 10% / 5%  / 1%  : Wait for 150 days TOG.7035
-  - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7034
-  - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7030
+  - 15% / 10% / 5%  / 1%  : Wait for 150 days
+    - *It seems as if people from far and wide have heard of my offering to the Ancestors. Now..*
+    - Add Modifier in Capital: [Inspired Warrior](Modifiers#Inspired-Warriors)
+  - 25% / 20% / 10% / 5%  : Wait for 100 days
+    - *My [Root.GetMarshalName] [ancestors_marshal.GetFirstName] has suggested some interesting changes concerning how..*
+    - *One of my commanders has suggested some interesting changes concerning how we train and equip our..*
+    - +100 Military Technology
+  - 25% / 20% / 10% / 5%  : Wait for 100 days
     - *I have recently noticed one of my soldiers. [ancestors_commander.GetFirstName] is something else..*
     - (If: [Notable Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Full Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Game Rule: Gender `all`](Game-Rules#Gender)) OR [Matriarchal Religion Doctrine](Religions#Matriarchal)
       - Create Female [Commander](Characters Generation#Commander-Ancestors)
     - (Not: Above)
       - Create Male [Commander](Characters Generation#Commander-Ancestors)
-  - 15% / 10% / 5%  / 5%  : Wait for 360 days TOG.7011 (Not: [Strong Trigger](Triggers#Strong))
-  - 10% / 10% / 20% / 15% : Wait for 360 days TOG.7032 (If: [can_have_more_leadership_traits](https://ck2.paradoxwikis.com/Conditions))
-  - 5%  / 5%  / 10% / 15% : Wait for 100 days TOG.7033
+  - 15% / 10% / 5%  / 5%  : Wait for 360 days (Not: [Strong Trigger](Triggers#Strong))
+    - *I am not sure that athleticism runs in my family, but it never hurts to try a little. However..*
+    - Add Trait: Robust
+    - Remove Trait: Weak
+    - Remove Trait: Feeble
+  - 10% / 10% / 20% / 15% : Wait for 360 days (If: [can_have_more_leadership_traits](https://ck2.paradoxwikis.com/Conditions))
+    - *If my Ancestors ever taught me anything, it is that a warrior's greatness..*
+    - One of Traits (10% each): Cavalry Leader, Defender, Flanker, Heavy Infantry Leader, Inspiring Leader, Light Foot Leader, Siege Leader
+  - 5%  / 5%  / 10% / 15% : Wait for 100 days
+    - *Oh, [Root.Religion.GetRandomEvilGodName] be cursed! Today I made a senseless mistake in the..*
+    - [Add Maimed Effect](Effects#Add-Maimed)
   - 35% / 35% / 35% / 35% : Nothing
 - Prosperity (Limb / Human / Big / Small)
   - 1%  / 5%  / 5%  / 1%  : Wait for 500 days
-    - (If: Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation)) TOG.7044
-    - (Not: Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation)) TOG.7040
-  - 15% / 15% / 15% / 5%  : Wait for 100 days TOG.7041
-  - 10% / 15% / 15% / 10% : Wait for 100 days TOG.7042
+    - (If: Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+      - *The recent epidemics have ravaged my capital [Root.Capital.GetName] and its populace. However, during..*
+      - [Decrease Depopulation Effect](Effects#Decrease-Depopulation)
+    - (Not: Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+      - *The last few seasons have been treating my capital [Root.Capital.GetName] well, and by well..*
+      - (Not: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+        - [Increase Prosperity Effect](Effects#Increase-Prosperity)
+      - (If: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+        - +1 x Yearly Income (Min 50) Gold
+  - 15% / 15% / 15% / 5%  : Wait for 100 days
+    - *My [Root.GetTreasurerName] [ancestors_treasurer.GetFirstName] has come to me with some new ideas regarding trade..*
+    - *One of my advisors has come to me with some new ideas regarding trade and infrastructure. All of them seem..*
+    - +100 Economy Technology
+  - 10% / 15% / 15% / 10% : Wait for 100 days
+    - *Recently I have had good fortune and made quite a few bargains. At first, it was only..*
+    - Add Modifier: [Bargainer](Modifiers#Bargainer) for 10 years
   - 5%  / 5%  / 10% / 10% : Wait for 300 days TOG.7043
+    - *One of my subjects realized that I have been overtaxing everyone for quite some time, and now..*
+    - Add Modifier: [Overtaxed Subjects](Modifiers#Overtaxed-Subjects) for 5 years
   - 20% / 35% / 35% / 20% : Nothing
 - Wisdom (Limb / Human / Big / Small)
   - 10% / 5%  / 1%  / 1%  : Wait for 400 days TOG.7050 (Not: [Smart Trigger](Triggers#Smart))
