@@ -90,7 +90,42 @@ Outcomes
       - Wait for 3000 days + 1-2000 days
         - [Cat Dies! Decide on Funeral Event](Events-Pet#Cat-Dies-Decide-on-Funeral)
       - Wait for 30 + 1-100 days
-        - 77861
+        - *Your two pets truly fight like cat and dog. You can barely sleep at night unless you lock..*
+        - Random Friend/Courtier: Age > 7 AND Not Trait Cruel AND Not Trait Incapable AND Not Modifier Pet Cat/Hunting Dog
+        - Wait for 30 days + 1-30 days
+          - *Today, when you were going for a hunt, you couldn't find your loyal canine companion..*
+          - *It is time to go to bed and you are searching for your cat. You attempt your..*
+          - *Some time was just what your pets needed. One day they simply stopped fighting and..*
+          - 25%
+            - Remove Modifier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
+            - _
+              - 75%
+                - Add Trait: Depressed
+            - _
+              - Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
+          - 25%
+            - Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
+            - _
+              - 75%
+                - Add Trait: Depressed
+            - _
+              - Remove Modifier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
+          - 50%
+            - Add Modifier: [Pet Best Friends](Modifiers#Pet-Best-Friends)
+        - _
+          - Remove Modifier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
+          - Add Modifier Friend/Courtier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
+          - Wait for 2555 days + 1-1000 days
+            - WoL.5290
+          - Wait for 100 days
+            - 77855
+        - _
+          - Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
+          - Add Modifier Friend/Courtier: [Pet Cat](Modifiers#Pet-Cat)
+          - Wait for 2555 days + 1-1000 days
+            - 77802
+          - Wait for 100 days
+            - 77855
     - _
       - Add [Bad Person Modifier](Modifiers#Bad-Person) for 1 year
   - 5%  / 5%  / 10% / 20% : Wait for 150 days
