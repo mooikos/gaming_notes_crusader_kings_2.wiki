@@ -14,6 +14,13 @@
 - +0.5 Health
 - +0.1 Fertility
 
+## Pet Cat
+- +1 Health
+- +1 Intrigue
+
+## Respected by the People
+- +20 Opinion Same Religion
+
 ## Strategic Innovation
 - +4 Martial
 
