@@ -16,6 +16,31 @@
   - *Excruciating pain is shooting through your whole body, originating from the stump where your leg used to..*
   - Add Trait: One-Legged
 
+# Decrease Depopulation
+
+- (If Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - Remove Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+- (If Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - Remove Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+  - Add Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation) permanently
+- (If Modifier: [Severe Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - Remove Modifier: [Severe Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+  - Add Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation) permanently
+
+# Decrease Prosperity
+
+- (If Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Remove Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
+  - Add Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - Set Prosperity: 250
+- (If Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Remove Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
+  - Add Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - Set Prosperity: 100
+- (If Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Remove Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
+  - Set Prosperity: 0
+
 # Downgrade Seer
 
 - None => [Hesitant Seer](Modifiers#Hesitant-Seer)
@@ -24,17 +49,39 @@
 - [Hesitant Seer](Modifiers#Hesitant-Seer) => [Distraught Seer](Modifiers#Distraught-Seer)
 - [Distraught Seer](Modifiers#Distraught-Seer) => Resets to 2555 days
 
+# Increase Depopulation
+
+- (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - 5%: (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `nomad`/`tribal` AND [num_of_settlements](https://ck2.paradoxwikis.com/Conditions) < 3) 1500%, (If: [hospital_level](https://ck2.paradoxwikis.com/Conditions) > 0) 150%
+    - _
+  - 95%: (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `city`/`temple`/`castle`/`tribal`
+    - Set Prosperity: 0
+    - Remove Modifier: [Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
+    - Add modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+- (If Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - 20% (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `nomad`/`tribal` AND [num_of_settlements](https://ck2.paradoxwikis.com/Conditions) < 3) 400%, (If: [hospital_level](https://ck2.paradoxwikis.com/Conditions) > 0) 140%
+    - _
+  - 80% (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `city`/`temple`/`castle`/`tribal`
+    - Remove Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+    - Add modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+- (If Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
+  - 40% (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `nomad`/`tribal` AND [num_of_settlements](https://ck2.paradoxwikis.com/Conditions) < 3) 150%, (If: [hospital_level](https://ck2.paradoxwikis.com/Conditions) > 0) 120%
+    - _
+  - 60% (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `city`/`temple`/`castle`/`tribal`
+    - Remove Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+    - Add modifier: [Severe Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
+
 # Increase Prosperity
 
 - (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation) OR [Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
   - Add Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
-  - +100 Prosperity
-- (Not Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Set Prosperity: 100
+- (If Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
   - Add Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
-  - +250 Prosperity
-- (Not Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))Prosperity))
+  - Set Prosperity: 250
+- (If Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))Prosperity))
   - Add Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
-  - +500 Prosperity
+  - Set Prosperity: 500
 
 # Remove Scrying Omen
 
