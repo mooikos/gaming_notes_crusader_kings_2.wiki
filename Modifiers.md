@@ -30,6 +30,14 @@
 - -1 Diplomacy
 - 0.1 Fertility
 
+## Encouraging Vision
+- +1 Martial
+- +15 Combat
+
+## Fearful Vision
+- -1 Martial
+- -10 Combat
+
 ## Good Listener
 - +2 Diplomacy
 
@@ -52,6 +60,10 @@
 - +1 Diplomacy
 - +0.1 Fertility
 
+## Reassuring Vision
+- +1 Learning
+- +1 Stewardship
+
 ## Respected by the People
 - +20 Opinion Same Religion
 
@@ -60,6 +72,10 @@
 
 ## Student of Strategy
 - +1 Martial
+
+## Upsetting Vision
+- -1 Learning
+- -1 Stewardship
 
 
 # Map
