@@ -3,6 +3,7 @@
 - [Ambition](Events-Ambitions)
 - [Health](Events-Health)
 - [Pagan Ancestors Worship](Events-Pagan-Ancestors-Worship)
+- [Pet](Events-Pet)
 
 # Template
 
