@@ -44,6 +44,9 @@
 ## Hesitant Seer
 - +1 Learning
 
+## Inspired Warriors
+- +25% Levy Size
+
 ## Invigorated
 - +0.5 Health
 - +0.1 Fertility
