@@ -11,6 +11,9 @@
 ## Bad Person
 - -1 Diplomacy
 
+## Bargainer
+- +2 Stewardship
+
 ## Blessing of Health
 - +2 Health
 
