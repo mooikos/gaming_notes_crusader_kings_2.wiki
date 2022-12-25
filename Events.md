@@ -2,6 +2,7 @@
 
 - [Ambition](Events-Ambitions)
 - [Health](Events-Health)
+- [Hermetics](Events-Hermetics)
 - [Pagan Ancestors Worship](Events-Pagan-Ancestors-Worship)
 - [Pet](Events-Pet)
 
