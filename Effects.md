@@ -1,3 +1,21 @@
+# Add Maimed
+
+- (Not Trait: Disfigured) 10%
+  - *Your formerly smooth face is now a torn, disgusting mess. You are Disfigured.*
+  - Add Trait: Disfigured
+- (Not Trait: Mangled) 5%
+  - *The shape of your body has changed forever, crushed bones and damage to your internal..*
+  - Add Trait: Mangled
+- (Not Trait: One-Eyed) 15%
+  - *Briefly, you could see it coming. Perhaps you could have acted differently to avoid this. You are..*
+  - Add Trait: One-Eyed
+- (Not Trait: One-Handed) 20%
+  - *There is only a stump where your hand used to be, you are now One-Handed*
+  - Add Trait: One-Handed
+- (Not Trait: One-Legged) 10%
+  - *Excruciating pain is shooting through your whole body, originating from the stump where your leg used to..*
+  - Add Trait: One-Legged
+
 # Downgrade Seer
 
 - None => [Hesitant Seer](Modifiers#Hesitant-Seer)
