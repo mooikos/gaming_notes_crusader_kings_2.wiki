@@ -65,16 +65,28 @@ Outcomes
 - Relationships (Limb / Human / Big / Small)
   - 10% / 10% / 1%  / 1%  : Wait for 350 days TOG.7024
   - 15% / 15% / 15% / 5%  : Wait for 100 days
-    - Find or [Create Lover](Characters-Generation#Lovers) Courtier
+    - *I don't know why I have never noticed [ancestors_lover.GetTitledFirstName] before. In fact, I have..*
+    - Find or [Create Lover](Characters-Generation#Lover) Courtier
       - [is_adult](https://ck2.paradoxwikis.com/Conditions) Man/Women based on [Prefers Men Trigger](Triggers#Prefers-Men)
       - Not: Incapable Trait, [is_close_relative](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), Prisoner
+    - Add Lover
     - Lover Add Trait: Homosexual
     - (if Lover is Woman) 50% Pregnancy
-  - 15% / 15% / 15% / 5%  : Wait for 150 days TOG.7021
-    - 
-  - 10% / 10% / 20% / 10% : Wait for 300 days TOG.7022
+  - 15% / 15% / 15% / 5%  : Wait for 150 days
+    - *There are few things I enjoy more than the company of [ancestors_friend.GetTitledFirstName]. I know..*
+    - Find or [Create Friend](Characters-Generation#Friend) Courtier
+      - Not: [Inaccessible Trigger](Triggers#Inaccessible), Incapable Trait, [is_friend](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), [is_rival](https://ck2.paradoxwikis.com/Conditions), Prisoner
+    - Add Friend
+    - Do Not Add Friend
+  - 10% / 10% / 20% / 10% : Wait for 300 days
+    - *I've been thinking a lot about my Ancestors lately and I'm reminded by the elusive nature of friendships..*
+    - Add [Good Listener Modifier](Modifiers#Good-Listener) for 10 years
   - 10% / 10% / 15% / 20% : Wait for 100 days TOG.7025
-  - 5%  / 5%  / 10% / 20% : Wait for 150 days TOG.7026
+  - 5%  / 5%  / 10% / 20% : Wait for 150 days
+    - *Did [ancestors_rival.GetTitledFirstName] always bug me like this? Not only does [ancestors_rival.GetSheHe] constantly..*
+    - Find or [Create Rival](Characters-Generation#Rival) Courtier
+      - Not: [Inaccessible Trigger](Triggers#Inaccessible), Incapable Trait, [is_friend](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), [is_rival](https://ck2.paradoxwikis.com/Conditions), Prisoner
+    - Add Rival
   - 35% / 35% / 35% / 35% : Nothing
 - War (Limb / Human / Big / Small)
   - 15% / 10% / 5%  / 1%  : Wait for 150 days TOG.7035
