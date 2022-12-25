@@ -1,3 +1,18 @@
+# Commander Ancestors
+
+- Age: 35
+- (?) Random Traits
+- Add Trait: Brave
+- Add Trait: Brilliant Strategist
+- Add Trait: Holy Warrior
+- Add Trait: Strong
+- Remove Trait: Craven
+- Remove Trait: Dull
+- Remove Trait: Feeble
+- Remove Trait: Imbecile
+- Remove Trait: Slow
+- Remove Trait: Weak
+
 # Friend
 
 - (?) Random Traits
