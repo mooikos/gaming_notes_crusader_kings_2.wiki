@@ -58,6 +58,9 @@
 - +50 Opinion for 100 years
 - [obidient](https://ck2.paradoxwikis.com/Conditions)
 
+## New Insights
+- +2 Learning
+
 ## Overtaxed Subjects
 - -20% Taxes
 
