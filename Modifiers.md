@@ -72,6 +72,10 @@
 - +1 Health
 - +1 Intrigue
 
+## Pet Owl
+- +1 Health
+- +1 Learning
+
 ## Pleasing Vision
 - +1 Diplomacy
 - +0.1 Fertility
