@@ -54,6 +54,9 @@
 - +0.5 Health
 - +0.1 Fertility
 
+## Overtaxed Subjects
+- -20% Taxes
+
 ## Pet Best Friend
 - +1 Diplomacy
 - +1 Intrigue
@@ -88,10 +91,10 @@
 
 ## Minor/Significant/Severe Depopulation
 
-- -0.20/-0.40/-0.60 Castle Tax, City Tax, Temple Tax, Tribal Tax
+- -20%/-40%/-60% Castle Tax, City Tax, Temple Tax, Tribal Tax
 - +5%/+10%/+25% Disease Resistance
-- -0.2/-0.4/-0.6 Garrison Size
-- -0.2/-0.4/-0.6 Levy Size
+- -20%/-40%/-60% Garrison Size
+- -20%/-40%/-60% Levy Size
 - -2/-4/-6 Supply Limit
 
 ## Prospering/Flourishing/Booming Prosperity
