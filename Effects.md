@@ -24,6 +24,18 @@
 - [Hesitant Seer](Modifiers#Hesitant-Seer) => [Distraught Seer](Modifiers#Distraught-Seer)
 - [Distraught Seer](Modifiers#Distraught-Seer) => Resets to 2555 days
 
+# Increase Prosperity
+
+- (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation) OR [Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Add Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - +100 Prosperity
+- (Not Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
+  - Add Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - +250 Prosperity
+- (Not Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))Prosperity))
+  - Add Modifier: [Booming- Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
+  - +500 Prosperity
+
 # Remove Scrying Omen
 
 - Remove Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
