@@ -7,6 +7,9 @@
 ## Blessing of Health
 - +2 Health
 
+## Good Listener
+- +2 Diplomacy
+
 ## Invigorated
 - +0.5 Health
 - +0.1 Fertility
