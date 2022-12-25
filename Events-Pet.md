@@ -9,14 +9,13 @@ Prerequisites
 
 Outcomes
 - Remove [Pet Best Friend Modifier](Modifiers#Pet-Best-Friend)
+- Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
 - (Not: [Dumb Trigger](Triggers#Dumb))
-  - Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
     - Wait for 35 days + 1-30 days
       - MNM.1213
 - (Not: [Dumb Trigger](Triggers#Dumb))
   - -0.6 x Annual Income Gold
-  - Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
   - (If: Greedy Trait)
     - Remove Trait: Greedy
   - (Not: Charitable Trait OR Greedy Trait)
@@ -25,6 +24,9 @@ Outcomes
     - Wait for 35 days + 1-30 days
       - MNM.1213
 - (If: Lunatic Trait OR Possessed Trait)
-  - Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
-  - 77803
+  - *The guard nods hesitantly and somewhat sullenly walks away. "Don't argue!" I yell..*
+  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
+    - Wait for 35 days + 1-30 days
+      - MNM.1213
 - (Not: [Dumb Trigger](Triggers#Dumb))
+  - _
