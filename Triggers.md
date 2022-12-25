@@ -37,6 +37,10 @@ Either
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Omen Relationship
+- Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
+- Modifier: [Pleasing Vision](Modifiers#Pleasing-Vision)
+
 ## Prefers Men
 
 Either
