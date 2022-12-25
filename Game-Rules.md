@@ -1,5 +1,11 @@
 # Options
 
+## Gender
+
+- Default
+- Historical
+- All
+
 ## Non-Epidemic Diseases
 
 - Default
