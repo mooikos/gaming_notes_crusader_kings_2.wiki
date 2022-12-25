@@ -10,6 +10,10 @@
 ## Blessing of Health
 - +2 Health
 
+## Distressing Vision
+- -1 Diplomacy
+- 0.1 Fertility
+
 ## Good Listener
 - +2 Diplomacy
 
@@ -25,6 +29,10 @@
 - +1 Health
 - +1 Intrigue
 
+## Pleasing Vision
+- +1 Diplomacy
+- +0.1 Fertility
+
 ## Respected by the People
 - +20 Opinion Same Religion
 
@@ -33,6 +41,7 @@
 
 ## Student of Strategy
 - +1 Martial
+
 
 # Map
 
