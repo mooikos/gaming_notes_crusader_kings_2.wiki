@@ -1,3 +1,7 @@
+# Nothing Happened
+
+- ?
+
 # Pets Death Vision
 
 Prerequisites
@@ -16,3 +20,12 @@ Outcomes
       - [Upgrade Seer Effect](Effects#Upgrade-Seer)
     - (If: [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
       - [Downgrade Seer Effect](Effects#Downgrade-Seer)
+    - [Remove Scrying Omen Effect](Effects#Remove-Scrying-Omen)
+
+# Something Bad Happens
+
+- ?
+
+# Something Good Happens
+
+- ?
