@@ -85,8 +85,18 @@
 
 ## Minor/Significant/Severe Depopulation
 
-- -0.20/-0.40/-0.60 Castle Tax, City Tax, Temple Tax, Trade Post
-- Disease Resistance
-- Garrison Size
-- Levy Size
-- Supply Limit
+- -0.20/-0.40/-0.60 Castle Tax, City Tax, Temple Tax, Tribal Tax
+- +5%/+10%/+25% Disease Resistance
+- -0.2/-0.4/-0.6 Garrison Size
+- -0.2/-0.4/-0.6 Levy Size
+- -2/-4/-6 Supply Limit
+
+## Prospering/Flourishing/Booming Prosperity
+
+- +10%/+20%/+30% Taxes
+- -10%/-15%/-20% Disease Resistance
+- +20%/+40%/+60% Levy Reinforcement Rate
+- -1%/-1.5%/-2% Local Revolt Risk
+- ./+1/+2 Supply Limit
+- ./-2.5%/-5% Local Build Cost Modifier
+- ./-2.5%/-5% Local Build Time Modifier
