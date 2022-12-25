@@ -103,6 +103,11 @@ Outcomes
   - 15% / 10% / 5%  / 1%  : Wait for 150 days TOG.7035
   - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7034
   - 25% / 20% / 10% / 5%  : Wait for 100 days TOG.7030
+    - *I have recently noticed one of my soldiers. [ancestors_commander.GetFirstName] is something else..*
+    - (If: [Notable Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Full Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Game Rule: Gender `all`](Game-Rules#Gender)) OR [Matriarchal Religion Doctrine](Religions#Matriarchal)
+      - Create Female [Commander](Characters Generation#Commander-Ancestors)
+    - (Not: Above)
+      - Create Male [Commander](Characters Generation#Commander-Ancestors)
   - 15% / 10% / 5%  / 5%  : Wait for 360 days TOG.7011 (Not: [Strong Trigger](Triggers#Strong))
   - 10% / 10% / 20% / 15% : Wait for 360 days TOG.7032 (If: [can_have_more_leadership_traits](https://ck2.paradoxwikis.com/Conditions))
   - 5%  / 5%  / 10% / 15% : Wait for 100 days TOG.7033
