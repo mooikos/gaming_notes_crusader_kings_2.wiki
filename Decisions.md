@@ -11,8 +11,12 @@ Prerequisites
 
 Outcomes
 - Remove Modifier: [Follower of XYZ](Modifiers)
+- (If: Baltic) [Pick Patron Deity Baltic Event](Events-Ancestors-Worship#Pick-Patron-Deity-Baltic)
+- (If: Finnish) [Pick Patron Deity Finnish Event](Events-Ancestors-Worship#Pick-Patron-Deity-Finnish)
+- (If: Slavic) [Pick Patron Deity Slavic Event](Events-Ancestors-Worship#Pick-Patron-Deity-Slavic)
+- (If: West African) [Pick Patron Deity West African Event](Events-Ancestors-Worship#Pick-Patron-Deity-West-African)
 - Wait for 10 days
-  - [Pick Patron Deity West African Event](Events-Pagan-Ancestors-Worship#Pick-Patron-Deity-West-African)
+  - [Main Deity Event](Events-Ancestors-Worship#Main-Deity)
 
 # Worship the Ancestors
 
@@ -23,4 +27,4 @@ Prerequisites
 - Religion (Reformed): Baltic, Finnish , Slavic, Tengri, West African
 
 Outcomes
-- [Worship the Ancestors Event](Events-Pagan-Ancestors-Worship#Worship-the-Ancestors)
+- [Worship the Ancestors Event](Events-Ancestors-Worship#Worship-the-Ancestors)
