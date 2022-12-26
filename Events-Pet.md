@@ -1,3 +1,15 @@
+# Bad New Owner
+
+*Today I decided to go and visit my cat at [From.GetTitledFirstName]'s residence. However, when I..*
+
+Outcomes
+- Remove Modifier New Owner: [Pet Cat](Modifiers#Pet-Cat) / [Hunting Dog](Modifiers#Pet-Hunting-Dog)
+- Add Rival: New Owner
+- (If: Friend New Owner)
+  - Remove Friend: New Owner
+- (If: Lover New Owner)
+  - Remove Lover: New Owner
+
 # Cat Dies! Decide on Funeral
 
 *My magnificent cat curled up in its favourite spot by the window last night. I think..*
@@ -52,6 +64,17 @@ Outcomes
     - Wait for 35 days + 1-30 days
       - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)   MNM.1213
 
+# Good New Owner
+
+*Today I decided to go and visit my cat at [From.GetTitledFirstName]'s residence. When I arrived I found..*
+
+*Thank you, [From.GetFirstName], for taking such good care of my dog!*
+
+Outcomes
+- (If: Friend New Owner)
+  - +10 Self Opinion New Owner
+- (Not: Friend New Owner)
+  - Add Friend: New Owner
 
 # Owl Dies! Decide on Funeral
 
