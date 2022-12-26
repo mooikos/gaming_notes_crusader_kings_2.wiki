@@ -37,14 +37,16 @@ Prerequisites
 
 Outcomes
 - Remove Modifier: [Hunting Dog Modifier](Modifiers#Pet-Hunting-Dog)
+- Remove Event: [Puppy is Growing](#Puppy-is-Growing)
+- Remove Event: [Spending Time Outside Training Dog](#Spending-Time-Outside-Training-Dog)
+- 
 - _ 
-  - Remove Event: [Puppy is Growing](#Puppy-is-Growing)
+  - _
 - _ 
-  - WoL.5291
+  - _
 - (If: Lunatic Trait OR Possessed Trait)
   - -2 x Yearly Income Gold
   - Add Modifier Capital: [Pyramid](Modifiers#Pyramid) permanently
-  - WoL.5291
 - (After)
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
     - Wait for 35 days + 1-30 days
