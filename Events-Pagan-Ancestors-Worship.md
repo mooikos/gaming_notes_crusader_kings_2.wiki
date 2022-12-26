@@ -7,12 +7,12 @@ Outcomes
   - Wait for 1 days
     - [Pick Patron Deity Decision Event](#Pick-Patron-Deity-Decision)
 - Either (in hidden menus) + Follow Up Text
+  - Add Modifier: [Follower of Anansi](Modifiers#Follower-of-Anansi)
   - Add Modifier: [Follower of Ayyur](Modifiers#Follower-of-Ayyur)
   - Add Modifier: [Follower of Bida](Modifiers#Follower-of-Bida)
-  - Add Modifier: [Follower of Tsumburbura](Modifiers#Follower-of-Tsumburbura)
-  - Add Modifier: [Follower of Dongo](Modifiers#Follower-of-Dongo)
-  - Add Modifier: [Follower of Anansi](Modifiers#Follower-of-Anansi)
   - Add Modifier: [Follower of Dan](Modifiers#Follower-of-Dan)
+  - Add Modifier: [Follower of Dongo](Modifiers#Follower-of-Dongo)
+  - Add Modifier: [Follower of Tsumburbura](Modifiers#Follower-of-Tsumburbura)
 
 # Worship the Ancestors Decision
 
