@@ -13,7 +13,7 @@ Outcomes
     - +1 Intrigue
   - (If: Learning < 15 AND [Follower of Morana/Tsumburbara](Modifiers))
     - +1 Learning
-- 15% (Not Courtier/Vassal: Fried, [Inaccessible Trigger](Triggers#Inaccessible) Incapable, Lover, Prisoner, Rival) AND Same [Follower of XYZ](Modifiers) AND (Not: [Follower of Anansi/Dan](Modifiers))
+- 15% (Not Courtier/Vassal: Friend, [Inaccessible Trigger](Triggers#Inaccessible) Incapable, Lover, Prisoner, Rival) AND Same [Follower of XYZ](Modifiers) AND (Not: [Follower of Anansi/Dan](Modifiers))
   - *It is early morning and you are at the shrine dedicated to..*
   - *It is a fine day and you are out hunting with a small party. As you..*
   - *Many find it odd that a [Root.GetTitle] [], but tending..*
