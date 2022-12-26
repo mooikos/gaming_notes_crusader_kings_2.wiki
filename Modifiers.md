@@ -105,7 +105,6 @@
 # Map
 
 ## Minor/Significant/Severe Depopulation
-
 - -20%/-40%/-60% Castle Tax, City Tax, Temple Tax, Tribal Tax
 - +5%/+10%/+25% Disease Resistance
 - -20%/-40%/-60% Garrison Size
@@ -113,7 +112,6 @@
 - -2/-4/-6 Supply Limit
 
 ## Prospering/Flourishing/Booming Prosperity
-
 - +10%/+20%/+30% Taxes
 - -10%/-15%/-20% Disease Resistance
 - +20%/+40%/+60% Levy Reinforcement Rate
@@ -121,3 +119,6 @@
 - ./+1/+2 Supply Limit
 - ./-2.5%/-5% Local Build Cost Modifier
 - ./-2.5%/-5% Local Build Time Modifier
+
+## Pyramid
+- -5% Local Revolt Risk
