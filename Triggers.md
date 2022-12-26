@@ -37,6 +37,11 @@ Either
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Minor Deity
+
+Either
+- Modifier: [Follower of XYZ](Modifiers)
+
 ## Omen Relationship
 
 Either
