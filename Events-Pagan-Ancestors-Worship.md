@@ -115,17 +115,23 @@ Outcomes
         - _
           - Remove Modifier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
           - Add Modifier Friend/Courtier: [Pet Hunting Dog](Modifiers#Pet-Hunting-Dog)
-          - Wait for 2555 days + 1-1000 days
-            - WoL.5290
           - Wait for 100 days
-            - 77855
+            - (If Trait Friend/Courtier: Affectionate, Celibate, Charitable, Gregarious, Kind, Patient, Playful, Schemer)
+              - [Good New Owner Event](Events-Pet#Good-New-Owner)
+            - (If Trait Friend/Courtier: Brooding, Cruel, Haughty, Impaler, Wroth)
+              - [Bad New Owner Event](Events-Pet#Bad-New-Owner)
+          - Wait for 2555 days + 1-1000 days
+            - [Dog Dies! Decide on Funeral Event](Events-Pet#Dog-Dies-Decide-on-Funeral)
         - _
           - Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
           - Add Modifier Friend/Courtier: [Pet Cat](Modifiers#Pet-Cat)
-          - Wait for 2555 days + 1-1000 days
-            - 77802
           - Wait for 100 days
-            - 77855
+            - (If Trait Friend/Courtier: Affectionate, Celibate, Charitable, Gregarious, Kind, Patient, Playful, Schemer)
+              - [Good New Owner Event](Events-Pet#Good-New-Owner)
+            - (If Trait Friend/Courtier: Brooding, Cruel, Haughty, Impaler, Wroth)
+              - [Bad New Owner Event](Events-Pet#Bad-New-Owner)
+          - Wait for 2555 days + 1-1000 days
+            - [Cat Dies! Decide on Funeral Event](Events-Pet#Cat-Dies-Decide-on-Funeral)
     - _
       - Add [Bad Person Modifier](Modifiers#Bad-Person) for 1 year
   - 5%  / 5%  / 10% / 20% : Wait for 150 days
