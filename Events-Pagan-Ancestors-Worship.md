@@ -1,4 +1,4 @@
-# Ancestor Worship Decision Events
+# Ancestor Worship Decision
 
 ***Worship the Ancestors** Decision*
 
