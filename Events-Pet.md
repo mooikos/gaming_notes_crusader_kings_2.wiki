@@ -8,28 +8,48 @@ Prerequisites
 - Has [Pet Cat Modifier](Modifiers#Pet-Cat)
 
 Outcomes
-- Remove [Pet Best Friend Modifier](Modifiers#Pet-Best-Friend)
-- Remove [Pet Cat Modifier](Modifiers#Pet-Cat)
+- Remove Modifier: [Pet Best Friend](Modifiers#Pet-Best-Friend)
+- Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
 - (Not: [Dumb Trigger](Triggers#Dumb))
-  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
-      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
+  - _
 - (Not: [Dumb Trigger](Triggers#Dumb))
   - -0.6 x Annual Income Gold
   - (If: Greedy Trait)
     - Remove Trait: Greedy
   - (Not: Charitable Trait OR Greedy Trait)
     - Add Trait: Charitable
-  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
-      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
 - (If: Lunatic Trait OR Possessed Trait)
   - *The guard nods hesitantly and somewhat sullenly walks away. "Don't argue!" I yell..*
+  - _
+- (If: [Dumb Trigger](Triggers#Dumb))
+  - _
+- (After)
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
     - Wait for 35 days + 1-30 days
       - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
-- (If: [Dumb Trigger](Triggers#Dumb))
-  - _
+
+# Dog dies! Decide on funeral
+
+*Your faithful and trusted hunting dog has finally taken his last breath. Long has he..*
+
+Prerequisites
+- Has [Hunting Dog Modifier](Modifiers#Pet-Hunting-Dog)
+
+Outcomes
+- Remove Modifier: [Hunting Dog Modifier](Modifiers#Pet-Hunting-Dog)
+- _ 
+  - Remove Event: [Puppy is Growing](#Puppy-is-Growing)
+- _ 
+  - WoL.5291
+- (If: Lunatic Trait OR Possessed Trait)
+  - -2 x Yearly Income Gold
+  - Add Modifier Capital: [Pyramid](Modifiers#Pyramid) permanently
+  - WoL.5291
+- (After)
+  - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
+    - Wait for 35 days + 1-30 days
+      - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)   MNM.1213
+
 
 # Owl Dies! Decide on Funeral
 
@@ -50,3 +70,23 @@ Outcomes
     - Death!!
 - (If: [Dumb Trigger](Triggers#Dumb))
   - _
+
+# Puppy is Growing
+
+*Your dog is growing quickly and is no longer a little puppy. He runs fast and has a..*
+
+Outcomes
+- +10 Prestige
+
+# Spending Time Outside Training Dog
+
+*In the past months you have been spending a lot of time outside, training your trusty hunting..*
+
+Outcomes
+- (If: [Weak Trigger](Triggers#Weak))
+  - Remove Trait: Feeble
+  - Remove Trait: Weak
+- (Not: [Weak Trigger](Triggers#Weak)) AND (If Trait: Diligent)
+  - +1 Health
+- (Not: [Weak Trigger](Triggers#Weak)) AND (Not Trait: Diligent)
+  - Add Trait: Diligent
