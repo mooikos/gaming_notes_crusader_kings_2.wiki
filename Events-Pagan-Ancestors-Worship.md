@@ -1,6 +1,4 @@
-# Ancestor Worship Decision
-
-***Worship the Ancestors** Decision*
+# Worship the Ancestors Decision
 
 Prerequisites
 - Pagan Religion: Baltic, Finnish, Slavic, Tengri, West African
