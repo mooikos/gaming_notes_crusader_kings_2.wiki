@@ -41,6 +41,78 @@
 - -1 Martial
 - -10 Combat
 
+## Follower of Akka
+- +2 Diplomacy
+- -1 Martial
+
+## Follower of Ayyur
+- +2 Diplomacy
+- -1 Intrigue
+
+## Follower of Anansi
+- +20% Plot Power
+- -15% Plot Power on Self
+
+## Follower of Bida
+- +2 Stewardship
+- -1 Learning
+
+## Follower of Dan
+- +2 Learning
+- -1 Martial
+
+## Follower of Dievas
+- +2 Diplomacy
+- -1 Intrigue
+
+## Follower of Dongo
+- +10 Combat
+- -1 Diplomacy
+
+## Follower of Jarilo
+- +2 Stewardship
+- -1 Martial
+
+## Follower of Lempo
+- +2 Intrigue
+- -1 Martial
+
+## Follower of Morana
+- +2 Learning
+- -1 Stewardship
+
+## Follower of Perkunas
+- +2 Martial
+- -1 Learning
+
+## Follower of Perun
+- +2 Martial
+- -1 Intrigue
+
+## Follower of Tapio and Mielikki
+- +2 Martial
+- -1 Learning
+
+## Follower of Tsumburbura
+- +10 Opinion Dynasty
+- -15% Plot Power on Self
+
+## Follower of Ukko
+- +2 Stewardship
+- -1 Intrigue
+
+## Follower of Veles
+- +2 Intrigue
+- -1 Martial
+
+## Follower of Velnias
+- +2 Intrigue
+- -1 Diplomacy
+
+## Follower of Zemyna
+- +2 Stewardship
+- -1 Martial
+
 ## Good Listener
 - +2 Diplomacy
 
