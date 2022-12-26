@@ -54,8 +54,8 @@ Outcomes
 
 *You placed the delicate little idol on the offering stone and paid your respect to your..*
 
-Outcomes
-- Health (Limb / Human / Big / Small "Weights")
+## Health
+- (Limb / Human / Big / Small "Weights")
   - 10% / 5%  / 1%  / 1%  : Wait for 30 days
     - (If: [Disease Trigger](Triggers#Disease))
       - *I am sick, I know I am. Yet my physician has been struck dumb by how much..*
@@ -76,7 +76,9 @@ Outcomes
     - Wait for 20 days
       - [Meta Ill Event](Events-Health#Meta-Ill) 
   - 35% / 30% / 50% / 40% : Nothing
-- Relationships (Limb / Human / Big / Small)
+
+## Relationships 
+- (Limb / Human / Big / Small "Weights")
   - 10% / 10% / 1%  / 1%  : Wait for 350 days
     - *Recently I have felt as if I have gained a totally new understanding of my people. What drives..*
     - Add [Respected by the People Modifier](Modifiers#Respected-by-the-People) permanent
@@ -154,7 +156,9 @@ Outcomes
       - Not: [Inaccessible Trigger](Triggers#Inaccessible), Incapable Trait, [is_friend](https://ck2.paradoxwikis.com/Conditions), [is_lover](https://ck2.paradoxwikis.com/Conditions), [is_rival](https://ck2.paradoxwikis.com/Conditions), Prisoner
     - Add Rival
   - 35% / 35% / 35% / 35% : Nothing
-- War (Limb / Human / Big / Small)
+
+## War
+- (Limb / Human / Big / Small "Weights")
   - 15% / 10% / 5%  / 1%  : Wait for 150 days
     - *It seems as if people from far and wide have heard of my offering to the Ancestors. Now..*
     - Add Modifier in Capital: [Inspired Warriors](Modifiers#Inspired-Warriors)
@@ -180,7 +184,9 @@ Outcomes
     - *Oh, [Root.Religion.GetRandomEvilGodName] be cursed! Today I made a senseless mistake in the..*
     - [Add Maimed Effect](Effects#Add-Maimed)
   - 35% / 35% / 35% / 35% : Nothing
-- Prosperity (Limb / Human / Big / Small)
+
+## Prosperity
+- (Limb / Human / Big / Small "Weights")
   - 1%  / 5%  / 5%  / 1%  : Wait for 500 days
     - (If: Capital [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
       - *The recent epidemics have ravaged my capital [Root.Capital.GetName] and its populace. However, during..*
@@ -202,7 +208,9 @@ Outcomes
     - *One of my subjects realized that I have been overtaxing everyone for quite some time, and now..*
     - Add Modifier: [Overtaxed Subjects](Modifiers#Overtaxed-Subjects) for 5 years
   - 20% / 35% / 35% / 20% : Nothing
-- Wisdom (Limb / Human / Big / Small)
+
+## Wisdom
+- (Limb / Human / Big / Small "Weights")
   - 10% / 5%  / 1%  / 1%  : Wait for 400 days (Not: [Smart Trigger](Triggers#Smart))
     - *I have been contemplating the tales of my Ancestors. I am more than a little impressed by..*
     - Add Trait: Shrewd
