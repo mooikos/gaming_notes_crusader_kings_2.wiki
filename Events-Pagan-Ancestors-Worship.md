@@ -1,4 +1,4 @@
-# Pick Patron Deity Decision
+# Pick Patron Deity
 
 *There are many deities whom I can choose to follow. Will it be motherly Tsumburbura, Goddess of Fertility? Perhaps..*
 
@@ -14,7 +14,7 @@ Outcomes
   - Add Modifier: [Follower of Dongo](Modifiers#Follower-of-Dongo)
   - Add Modifier: [Follower of Tsumburbura](Modifiers#Follower-of-Tsumburbura)
 
-# Worship the Ancestors Decision
+# Worship the Ancestors
 
 Prerequisites
 - Pagan Religion: Baltic, Finnish, Slavic, Tengri, West African
