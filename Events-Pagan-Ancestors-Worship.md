@@ -151,9 +151,9 @@ Outcomes
   - 25% / 20% / 10% / 5%  : Wait for 100 days
     - *I have recently noticed one of my soldiers. [ancestors_commander.GetFirstName] is something else..*
     - (If: [Notable Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Full Status of Women](https://ck2.paradoxwikis.com/Realm_laws#Status_of_Women) OR [Game Rule: Gender `all`](Game-Rules#Gender)) OR [Matriarchal Religion Doctrine](Religions#Matriarchal)
-      - Create Female [Commander](Characters Generation#Commander-Ancestors)
+      - Create Female [Commander](Characters-Generation#Commander-Ancestors)
     - (Not: Above)
-      - Create Male [Commander](Characters Generation#Commander-Ancestors)
+      - Create Male [Commander](Characters-Generation#Commander-Ancestors)
   - 15% / 10% / 5%  / 5%  : Wait for 360 days (Not: [Strong Trigger](Triggers#Strong))
     - *I am not sure that athleticism runs in my family, but it never hurts to try a little. However..*
     - Add Trait: Robust
