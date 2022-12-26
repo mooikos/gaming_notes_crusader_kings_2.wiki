@@ -197,7 +197,7 @@ Outcomes
     - Remove Trait: Slow
   - 15% / 15% / 15% / 5%  : Wait for 200 days
     - *An intriguing woman by the name of [ancestors_wise_woman.GetFirstName] recently joined my court. I could tell..*
-    - Create [Wise](Characters Generation#Wise-Ancestors)
+    - Create [Wise](Characters-Generation#Wise-Ancestors)
     - Add Modifier to Wise: [Loyal/Trusted Servant](Modifiers#LoyalTrusted-Servant)
   - 15% / 15% / 15% / 5%  : Wait for 300 days
     - *I enter my study only to find a stunning owl perched on my window sill. It observes me with..*
