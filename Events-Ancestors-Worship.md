@@ -18,7 +18,11 @@ Outcomes
   - *It is a fine day and you are out hunting with a small party. As you..*
   - *Many find it odd that a [Root.GetTitle] [], but tending..*
   - *When you needed an accomplice in a small scheme, [From.GetTitledFirstName] proved to..*
-  - 
+  - _
+    - Add Friend: Courtier/Vassal
+  - _
+    - +50 Piety
+- 15% 
 
 # Pick Patron Deity West African
 
