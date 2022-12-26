@@ -143,7 +143,7 @@ Outcomes
 - War (Limb / Human / Big / Small)
   - 15% / 10% / 5%  / 1%  : Wait for 150 days
     - *It seems as if people from far and wide have heard of my offering to the Ancestors. Now..*
-    - Add Modifier in Capital: [Inspired Warrior](Modifiers#Inspired-Warriors)
+    - Add Modifier in Capital: [Inspired Warriors](Modifiers#Inspired-Warriors)
   - 25% / 20% / 10% / 5%  : Wait for 100 days
     - *My [Root.GetMarshalName] [ancestors_marshal.GetFirstName] has suggested some interesting changes concerning how..*
     - *One of my commanders has suggested some interesting changes concerning how we train and equip our..*
