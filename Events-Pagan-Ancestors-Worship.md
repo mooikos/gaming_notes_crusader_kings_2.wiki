@@ -1,4 +1,4 @@
-# Pick Patron Deity
+# Pick Patron Deity West African
 
 *There are many deities whom I can choose to follow. Will it be motherly Tsumburbura, Goddess of Fertility? Perhaps..*
 
