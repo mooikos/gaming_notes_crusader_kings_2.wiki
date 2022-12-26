@@ -1,3 +1,19 @@
+# Pick Patron Deity Decision
+
+*There are many deities whom I can choose to follow. Will it be motherly Tsumburbura, Goddess of Fertility? Perhaps..*
+
+Outcomes
+- (If Courtier: Age > 15 AND Same Religion (Not: Prisoner) AND (Not: [Minor Deity Trigger](Triggers#Minor-Deity)))
+  - Wait for 1 days
+    - [Pick Patron Deity Decision Event](#Pick-Patron-Deity-Decision)
+- Either (in hidden menus) + Follow Up Text
+  - Add Modifier: [Follower of Ayyur](Modifiers#Follower-of-Ayyur)
+  - Add Modifier: [Follower of Bida](Modifiers#Follower-of-Bida)
+  - Add Modifier: [Follower of Tsumburbura](Modifiers#Follower-of-Tsumburbura)
+  - Add Modifier: [Follower of Dongo](Modifiers#Follower-of-Dongo)
+  - Add Modifier: [Follower of Anansi](Modifiers#Follower-of-Anansi)
+  - Add Modifier: [Follower of Dan](Modifiers#Follower-of-Dan)
+
 # Worship the Ancestors Decision
 
 Prerequisites
