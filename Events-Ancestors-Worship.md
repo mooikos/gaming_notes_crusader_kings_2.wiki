@@ -1,3 +1,25 @@
+# Main Deity
+
+Outcomes
+- 20%
+  - *You have toiled devoutly in your endeavor to follow the path of..*
+  - (If: Diplomacy < 15 AND [Follower of Akka/Dievas/Ayyur](Modifiers))
+    - +1 Diplomacy
+  - (If: Martial < 15 AND [Follower of Dongo/Perkunas/Perun/TapioAndMielikki](Modifiers))
+    - +1 Martial
+  - (If: Stewardship < 15 AND [Follower of Bida/Jarilo/Ukko/Zemyna](Modifiers))
+    - +1 Stewardship
+  - (If: Intrigue < 15 AND [Follower of Anansi/Lempo/Veles/Velnias](Modifiers))
+    - +1 Intrigue
+  - (If: Learning < 15 AND [Follower of Morana/Tsumburbara](Modifiers))
+    - +1 Learning
+- 15% (Not Courtier/Vassal: Fried, [Inaccessible Trigger](Triggers#Inaccessible) Incapable, Lover, Prisoner, Rival) AND Same [Follower of XYZ](Modifiers) AND (Not: [Follower of Anansi/Dan](Modifiers))
+  - *It is early morning and you are at the shrine dedicated to..*
+  - *It is a fine day and you are out hunting with a small party. As you..*
+  - *Many find it odd that a [Root.GetTitle] [], but tending..*
+  - *When you needed an accomplice in a small scheme, [From.GetTitledFirstName] proved to..*
+  - 
+
 # Pick Patron Deity West African
 
 *There are many deities whom I can choose to follow. Will it be motherly Tsumburbura, Goddess of Fertility? Perhaps..*
