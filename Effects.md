@@ -3,6 +3,14 @@
 - (Not Trait: Brave/Craven)
   - *There is nothing to fear, but fear itself. I've gained the Brave! trait.*
   - Add Trait: Brave
+  - Remove Trait: Craven
+
+# Add Lustful
+
+- (Not Trait: Caste/Lustful)
+  - *Life spent in the arms of another, is a life spent well. I've gained the Lustful! trait.*
+  - Add Trait: Lustful
+  - Remove Trait: Caste
 
 # Add Maimed
 
