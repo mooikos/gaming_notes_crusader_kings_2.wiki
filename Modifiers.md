@@ -4,7 +4,7 @@
 - +1 Martial
 - +1 Stewardship
 
-## Akka's Blessing
+## Akka/Tsumburburas/Zemyna's Blessing
 - +20% Fertility
 
 ## Aspiring Seer
@@ -173,12 +173,18 @@
 ## Strategic Innovation
 - +4 Martial
 
+## Struck by Lightning
+- -3 Health
+
 ## Student of Strategy
 - +1 Martial
 
 ## Upsetting Vision
 - -1 Learning
 - -1 Stewardship
+
+## Voice of Akka/Ayyur/Dievas
+- +10 Opinion General
 
 
 # Map
@@ -204,12 +210,3 @@
 
 ## Pyramid
 - -5% Local Revolt Risk
-
-## Struck by Lightning
-- -3 Health
-
-## Tsumburburas's Blessing
-- +20% Fertility
-
-## Zemyna's Blessing
-- +20% Fertility
