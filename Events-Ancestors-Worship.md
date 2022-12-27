@@ -167,7 +167,7 @@ Outcomes
       - _
 - 30%
   - Nothing
-- Wait for 1000 days + 1-400 days
+- Wait for 1001-1400 days
   - [Main Deity Event](#-Main-Deity)
 
 # Pick Patron Deity West African
@@ -275,12 +275,12 @@ Outcomes
     - *Recently this gorgeous black and white cat has been following me around everywhere. It seems..*
     - (Not: [Pet Cat Modifier](Modifiers#Pet-Cat)
       - Add [Pet Cat Modifier](Modifiers#Pet-Cat) permanent
-      - Wait for 3000 days + 1-2000 days
+      - Wait for 3001-5000 days
         - [Cat Dies! Decide on Funeral Event](Events-Pet#Cat-Dies-Decide-on-Funeral)
-      - Wait for 30 + 1-100 days
+      - Wait for 31-130 days
         - *Your two pets truly fight like cat and dog. You can barely sleep at night unless you lock..*
         - Random Friend/Courtier: Age > 7 AND Not Trait Cruel AND Not Trait Incapable AND Not Modifier Pet Cat/Hunting Dog
-        - Wait for 30 days + 1-30 days
+        - Wait for 31-60 days
           - *Today, when you were going for a hunt, you couldn't find your loyal canine companion..*
           - *It is time to go to bed and you are searching for your cat. You attempt your..*
           - *Some time was just what your pets needed. One day they simply stopped fighting and..*
@@ -308,7 +308,7 @@ Outcomes
               - [Good New Owner Event](Events-Pet#Good-New-Owner)
             - (If Trait Friend/Courtier: Brooding, Cruel, Haughty, Impaler, Wroth)
               - [Bad New Owner Event](Events-Pet#Bad-New-Owner)
-          - Wait for 2555 days + 1-1000 days
+          - Wait for 2556-3555 days
             - [Dog Dies! Decide on Funeral Event](Events-Pet#Dog-Dies-Decide-on-Funeral)
         - _
           - Remove Modifier: [Pet Cat](Modifiers#Pet-Cat)
@@ -318,7 +318,7 @@ Outcomes
               - [Good New Owner Event](Events-Pet#Good-New-Owner)
             - (If Trait Friend/Courtier: Brooding, Cruel, Haughty, Impaler, Wroth)
               - [Bad New Owner Event](Events-Pet#Bad-New-Owner)
-          - Wait for 2555 days + 1-1000 days
+          - Wait for 2556-3555 days
             - [Cat Dies! Decide on Funeral Event](Events-Pet#Cat-Dies-Decide-on-Funeral)
     - _
       - Add [Bad Person Modifier](Modifiers#Bad-Person) for 1 year
@@ -396,7 +396,7 @@ Outcomes
   - 15% / 15% / 15% / 5%  : Wait for 300 days
     - *I enter my study only to find a stunning owl perched on my window sill. It observes me with..*
     - Add Modifier: [Pet Owl](Modifiers#Pet-Owl) permanently
-    - Wait for 3500 days + 1-2000 days
+    - Wait for 3501-5500 days
       - [Owl Dies! Decide on Funeral Event](Events-Pet#Owl-Dies-Decide-on-Funeral)
   - 5%  / 10% / 20% / 10% : Wait for 300 days
     - *I know that my Ancestors always valued a wise and sharp mind, so I have decided..*
