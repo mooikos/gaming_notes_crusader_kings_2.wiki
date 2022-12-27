@@ -194,6 +194,9 @@
 - -2.5% Local Build Cost Modifier
 - -2.5% Local Build Time Modifier
 
+## Building Monument
+- -50% Levy Size
+
 ## Inspired Warriors
 - +25% Levy Size
 
