@@ -18,7 +18,7 @@ Outcomes
   - +1 Martial
 - _
   - Add Modifier: [Student of Strategy](Modifiers#Student-Of-Strategy) permanent
-  - Wait for 300 days + 1-900 days
+  - Wait for 301-1200 days
 
 *(Part 2) After many months studying the campaigns of Alexander the Great you have acquired many..*
 
@@ -50,14 +50,14 @@ Prerequisites
 Outcomes
 - _
   - -50 Gold
-  - Wait for 50 days + 1-10 days
+  - Wait for 51-60 days
 - Retry
 
 *(Part 3) The old warrior from the east has settled down in your castle, and your training is proceeding well..*
 
 Outcomes
 - +1 Martial
-- Wait for 50 days + 1-10 days
+- Wait for 51-60 days
 
 *(Part 4) You take a boat trip with your old warrior teacher on a nearby lake. As he fishes..*
 
@@ -66,7 +66,7 @@ Outcomes
   - -15 Prestige
 - _
   - +1 Martial
-  - Wait for 50 days + 1-10 days
+  - Wait for 51-60 days
 
 *(Part 5) As dusk falls after an intense day of sparring, you watch the setting sun from the castle ramparts..*
 
