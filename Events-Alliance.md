@@ -10,9 +10,11 @@ Prerequisites
 - Not Ruler: Same as Above AND ([has_non_aggression_pact_with](https://ck2.paradoxwikis.com/Conditions) Self, [war_with](https://ck2.paradoxwikis.com/Conditions) Self)
 - Not Trait Ruler: Same as Above
 
-
-
-
+Outcomes
+- Wait for 3 days
+  - [Suggest Non-Aggression Event](#Suggest-Non-Aggression)
+- _
+  - _
 
 # Suggest Non-Aggression
 
@@ -22,6 +24,8 @@ Outcomes
 - _
   - Add Modifier: [In a Pact of Non-Aggression](Modifiers#In-a-Pact-of-Non-Aggression)
   - Add Modifier: [In a Pact of Non-Aggression](Modifiers#In-a-Pact-of-Non-Aggression)
-
   - Wait for 3 days
-    - ZE.8002 
+    - *Dear [Root.GetTitledName],\n\nIf this agreement can lead to a better understanding between our peoples..* 
+- _
+  - Wait for 3 days
+    - *Dear [Root.GetTitledName],\n\nI am glad to hear you are well and that my [target_ruler.GetHusbandWifeOpp]'s visit..*
