@@ -119,6 +119,9 @@
 ## Good Listener
 - +2 Diplomacy
 
+## Happy Parent
+- +15 Opinion
+
 ## Hesitant Seer
 - +1 Learning
 
