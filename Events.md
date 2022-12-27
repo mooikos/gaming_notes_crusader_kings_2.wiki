@@ -5,6 +5,7 @@
 - [Hermetics](Events-Hermetics)
 - [Pagan Ancestors Worship](Events-Pagan-Ancestors-Worship)
 - [Pet](Events-Pet)
+- [Traits](Events-Traits)
 
 # Template
 
