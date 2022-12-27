@@ -1,9 +1,10 @@
 # List
 
+- [Alliance](Events-Alliance)
 - [Ambition](Events-Ambitions)
+- [Ancestors Worship](Events-Ancestors-Worship)
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
-- [Pagan Ancestors Worship](Events-Pagan-Ancestors-Worship)
 - [Pet](Events-Pet)
 - [Traits](Events-Traits)
 
