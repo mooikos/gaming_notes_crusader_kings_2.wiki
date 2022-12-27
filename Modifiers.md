@@ -189,6 +189,11 @@
 
 # Map
 
+## Blessed Lands
+- +20% Taxes
+- -2.5% Local Build Cost Modifier
+- -2.5% Local Build Time Modifier
+
 ## Inspired Warriors
 - +25% Levy Size
 
