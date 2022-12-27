@@ -1,19 +1,16 @@
 # Add Brave
-
 - (Not Trait: Brave/Craven)
   - *There is nothing to fear, but fear itself. I've gained the Brave! trait.*
   - Add Trait: Brave
   - Remove Trait: Craven
 
 # Add Lustful
-
 - (Not Trait: Caste/Lustful)
   - *Life spent in the arms of another, is a life spent well. I've gained the Lustful! trait.*
   - Add Trait: Lustful
   - Remove Trait: Caste
 
 # Add Maimed
-
 - (Not Trait: Disfigured) 10%
   - *Your formerly smooth face is now a torn, disgusting mess. You are Disfigured.*
   - Add Trait: Disfigured
@@ -31,7 +28,6 @@
   - Add Trait: One-Legged
 
 # Decrease Depopulation
-
 - (If Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
   - Remove Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
 - (If Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
@@ -42,7 +38,6 @@
   - Add Modifier: [Significant Depopulation](Modifiers#MinorSignificantSevere-Depopulation) permanently
 
 # Decrease Prosperity
-
 - (If Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
   - Remove Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
   - Add Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
@@ -56,7 +51,6 @@
   - Set Prosperity: 0
 
 # Downgrade Seer
-
 - None => [Hesitant Seer](Modifiers#Hesitant-Seer)
 - [Confident Seer](Modifiers#Confident-Seer) => [Aspiring Seer](Modifiers#Aspiring-Seer)
 - [Aspiring Seer](Modifiers#Aspiring-Seer) => [Hesitant Seer](Modifiers#Hesitant-Seer)
@@ -64,7 +58,6 @@
 - [Distraught Seer](Modifiers#Distraught-Seer) => Resets to 2555 days
 
 # Increase Depopulation
-
 - (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
   - 5%: (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `nomad`/`tribal` AND [num_of_settlements](https://ck2.paradoxwikis.com/Conditions) < 3) 1500%, (If: [hospital_level](https://ck2.paradoxwikis.com/Conditions) > 0) 150%
     - _
@@ -86,7 +79,6 @@
     - Add modifier: [Severe Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
 
 # Increase Prosperity
-
 - (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation) OR [Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))
   - Add Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
   - Set Prosperity: 100
@@ -98,7 +90,6 @@
   - Set Prosperity: 500
 
 # Remove Scrying Omen
-
 - Remove Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
 - Remove Modifier: [Encouraging Vision](Modifiers#Encouraging-Vision)
 - Remove Modifier: [Fearful Vision](Modifiers#Fearful-Vision)
@@ -110,8 +101,15 @@
 - Remove Event: [Something Bad Happens](Events-Hermetics#Something-Bad-Happens)
 - Remove Event: [Nothing Happened](Events-Hermetics#Nothing-Happened)
 
-# Upgrade Seer
+# Unprotected Sex
+- Chance: 50%
+  - venereal_disease_effect
+- Chance: 10%
+  - +100% (If Self/Other: [Fertile Trigger](Triggers#Fertile))
+  - -50% (If Self/Other: [Infertile Trigger](Triggers#Infertile))
+  - [Impregnate Effect](#Impregnate)
 
+# Upgrade Seer
 - None => [Aspiring Seer](Modifiers#Aspiring-Seer)
 - [Distraught Seer](Modifiers#Distraught-Seer) => [Hesitant Seer](Modifiers#Hesitant-Seer)
 - [Hesitant Seer](Modifiers#Hesitant-Seer) => [Aspiring Seer](Modifiers#Aspiring-Seer)
