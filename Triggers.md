@@ -25,6 +25,26 @@ Either
 - Trait: Attractive
 - Trait: Groomed
 
+## Fertile
+
+Both
+- [Fertile Trait Trigger](#Fertile-Trait)
+- Not: [Infertile Trait Trigger](#Infertile-Trait)
+
+## Fertile Trait
+
+Either
+- Trait: Charismatic Negotiator
+- Trait: Dancing Plague
+- Trait: Fortune Builder
+- Trait: Grey Eminence
+- Trait: Hedonist
+- Trait: Lustful
+- Trait: Midas Touched
+- Trait: Strong
+- Trait: Thrifty Clerk
+- Trait: Underhanded Rogue
+
 ## Ill
 
 Either
