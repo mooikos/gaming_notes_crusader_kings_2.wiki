@@ -3,6 +3,7 @@
 - [Alliance](Events-Alliance)
 - [Ambition](Events-Ambitions)
 - [Ancestors Worship](Events-Ancestors-Worship)
+- [Birth](Events-Birth)
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
 - [Pet](Events-Pet)
