@@ -189,6 +189,9 @@
 
 # Map
 
+## Ancestral/Holy Monument
+- +0.1 Prestige Monthly
+
 ## Blessed Lands
 - +20% Taxes
 - -2.5% Local Build Cost Modifier
