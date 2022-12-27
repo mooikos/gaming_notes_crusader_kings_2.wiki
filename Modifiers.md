@@ -137,6 +137,10 @@
 - +1 Health
 - +10 Combat
 
+## In a Pact of Non-Aggression
+- +10 Opinion
+- 3 years
+
 ## Invigorated
 - +0.5 Health
 - +0.1 Fertility
