@@ -4,6 +4,9 @@
 - +1 Martial
 - +1 Stewardship
 
+## Akka's Blessing
+- +20% Fertility
+
 ## Aspiring Seer
 - +1 Diplomacy
 - +1 Learning
@@ -197,3 +200,9 @@
 
 ## Struck by Lightning
 - -3 Health
+
+## Tsumburburas's Blessing
+- +20% Fertility
+
+## Zemyna's Blessing
+- +20% Fertility
