@@ -22,7 +22,7 @@ Either
 ## Fair
 
 Either
-- Trait: Fair
+- Trait: Attractive
 - Trait: Groomed
 
 ## Ill
