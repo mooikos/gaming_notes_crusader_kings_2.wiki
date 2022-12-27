@@ -1,5 +1,11 @@
 # List
 
+## Attraction
+
+Either
+- Not Man: [Prefers Men Trigger](#Prefers-Men)
+- Woman: [Prefers Men Trigger](#Prefers-Men)
+
 ## Disease
 
 Either
