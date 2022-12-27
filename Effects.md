@@ -1,3 +1,9 @@
+# Add Brave
+
+- (Not Trait: Brave/Craven)
+  - *There is nothing to fear, but fear itself. I've gained the Brave! trait.*
+  - Add Trait: Brave
+
 # Add Maimed
 
 - (Not Trait: Disfigured) 10%
