@@ -125,8 +125,9 @@
 ## Hesitant Seer
 - +1 Learning
 
-## Inspired Warriors
-- +25% Levy Size
+## Hunters Physique
+- +1 Health
+- +10 Combat
 
 ## Invigorated
 - +0.5 Health
@@ -181,6 +182,9 @@
 
 
 # Map
+
+## Inspired Warriors
+- +25% Levy Size
 
 ## Minor/Significant/Severe Depopulation
 - -20%/-40%/-60% Castle Tax, City Tax, Temple Tax, Tribal Tax
