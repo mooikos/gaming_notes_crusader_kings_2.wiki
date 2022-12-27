@@ -34,7 +34,7 @@ Chances
 - x3 (If Trait: Envious)
 
 Outcomes
-- Add Modifier Courtier: 2 x [Despise of Shyness](Modifiers#Despise-Shyness) towards Self
+- Add Modifier Courtier: 2 x [Despise of Shyness](Modifiers#Despise-Shyness) of Self
 
 # Shy - Respect
 
@@ -72,5 +72,4 @@ Chances
 - x5 (If Trait: Temperate)
 
 Outcomes
-- Add Modifier: [Approves of Shyness](Modifiers#Approves-of-Shyness)
-- Add Modifier Courtier: [Approves of Shyness](Modifiers#Approves-of-Shyness)
+- Add Modifier Courtier: 2 x [Approves of Shyness](Modifiers#Approves-of-Shyness) of Self
