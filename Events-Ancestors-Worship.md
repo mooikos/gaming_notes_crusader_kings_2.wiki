@@ -49,14 +49,72 @@ Outcomes
         - (If Trait: Homosexual)
           - Add Other Trait: Homosexual
         - [Unprotected Sex Effect](Effects#Unprotected-Sex)
+      - _
+        - _
     - (Not: Above)
       - Random Courtier/Vassal: Same as Above
   - (If: [Follower of Akka/Tsumburbara/Zemyna](Modifiers) AND ((If: Male OR (Female AND Age < 46)) AND (Not Trait: Celibate/Eunuch))
     - (If Random Spouse: Same as above)
-      -  TOG.7511 
+      - *Lately, you have striven to act in the spirit of [Akka/Tsumburbura/Zemyna] by treating your [From.GetHusbandWife] ..*
+      - _
+        - (Not: Lover OR Rival)
+          - Add: Lover
+        - (If: Rival)
+          - Remove: Rival
+        - (If: [Follower of Akka/Tsumburbara/Zemyna](Modifiers))
+          - Add Modifier: [Akka/Tsumburbara/Zemyna's Blessing](Modifiers)) for 5 years
+        - (If: Liege of Own Child)
+          - Add Modifier to Child: [Happy Parent](Modifiers#Happy-Parent) for 5 years
+        - [Unprotected Sex Effect](Effects#Unprotected-Sex)
+      - 50%
+        - Add Trait: Chaste
   - (If: [Follower of Morana/Veles/Velnias](Modifiers)
     - (If: (Heir > Child > Ward > Courtier AND Age > 3) AND Not Asked About Death for it) 
-      -   TOG.7513  for Above Target
+      - (Not: Heard a Story Recently)
+        - *Your [GetFromRelation], little [From.GetFirstName], has sought you out with a dead bird..*
+        - _
+          - Chance: 25%
+            - Add Trait: Kind
+          - Chance: 50%
+            - Remove Trait: Cruel
+          - 60%
+            - (Not Trait: Idolizer)
+              - Add Trait Target: Idolizer
+            - Target: +1 Learning
+            - Heard an Inspiring Story Recently
+          - 40%
+            - (Not Trait: Idolizer)
+              - Add Trait Target: Indolent
+            - Target: -1 Learning
+            - Heard an Dull Story Recently
+          - Wait for 3 days
+            - Below Heard a Story Recently
+        - _
+          - Chance: 25%
+            - Add Trait: Cruel
+          - Chance: 50%
+            - Remove Trait: Kind
+          - 60%
+            - (Not Trait: Willful)
+              - Add Trait Target: Willful
+            - Target: +1 Intrigue
+            - Heard an Hardening Story Recently
+          - 40%
+            - (Not Trait: Rowdy OR Timid)
+              - Add Trait Target: Timid
+            - Target: -1 Intrigue
+            - Heard an Inspiring Story Recently
+          - Wait for 3 days
+            - Below Scary a Story Recently
+        - _
+          - _
+      - (If: Heard a Story Recently)   TOG.7515
+        - *Your tale seemed to calm [From.GetTitledFirstName]. As you spoke, [From.GetSheHe] listened intently, while..*
+        - *[From.GetTitledFirstName] listened to your tale for a while. Once it had calmed [From.GetHerHim], [From.GetSheHe] seemed to..
+        - *Little [From.GetFirstName] listened in silence, a serious look on [From.GetHerHis] face. You could tell..*
+        - *Little [From.GetFirstName] listened in silence, a terrified look on [From.GetHerHis] face. Towards the end..*
+        - Same as Above
+        - Remove Heard a Story Recently
   - (If: [Follower of TapioAndMielikki](Modifiers)
     -   TOG.7517
 - 20%
