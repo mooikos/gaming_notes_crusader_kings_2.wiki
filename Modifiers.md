@@ -194,3 +194,6 @@
 
 ## Pyramid
 - -5% Local Revolt Risk
+
+## Struck by Lightning
+- -3 Health
