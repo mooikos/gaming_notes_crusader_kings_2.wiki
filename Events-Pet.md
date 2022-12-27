@@ -37,7 +37,7 @@ Outcomes
   - _
 - (After)
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
+    - Wait for 36-65 days
       - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)
 
 # Dog dies! Decide on funeral
@@ -61,7 +61,7 @@ Outcomes
   - Add Modifier Capital: [Pyramid](Modifiers#Pyramid) permanently
 - (After)
   - (If: [Distressing Vision Modifier](Modifiers#Distressing-Vision) OR [Pleasing Vision Modifier](Modifiers#Pleasing-Vision))
-    - Wait for 35 days + 1-30 days
+    - Wait for 36-65 days
       - [Pets Death Vision Event](Events-Hermetics#Pets-Death-Vision)   MNM.1213
 
 # Good New Owner
