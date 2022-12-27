@@ -71,6 +71,13 @@ Either
 
 ## Infertile
 
+Either
+- [Infertile Trait Trigger](#Infertile-Trait) AND Not [Fertile Trait Trigger](#Fertile-Trait)
+- Trait: Celibate
+- Trait: Eunuch
+
+## Infertile Trait
+
 Both
 - Trait: Aztec Disease
 - Trait: Cancer
@@ -94,10 +101,6 @@ Both
 - Trait: Severely Injured
 - Trait: Stressed
 - Trait: Weak
-
-## Infertile Trait
-
-Either
 
 ## Minor Deity
 
