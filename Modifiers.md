@@ -7,6 +7,10 @@
 ## Akka/Tsumburburas/Zemyna's Blessing
 - +20% Fertility
 
+## Approves of Shyness
+- +10 Opinion
+- 2 years
+
 ## Aspiring Seer
 - +1 Diplomacy
 - +1 Learning
@@ -27,6 +31,10 @@
 - +1 Martial
 - +1 Stewardship
 - +0.05 Prestige Monthly
+
+## Despise Shyness
+- -10 Opinion
+- 2 years
 
 ## Distraught Seer
 - -1 Learning
