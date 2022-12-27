@@ -57,6 +57,14 @@
 - [Hesitant Seer](Modifiers#Hesitant-Seer) => [Distraught Seer](Modifiers#Distraught-Seer)
 - [Distraught Seer](Modifiers#Distraught-Seer) => Resets to 2555 days
 
+# Impregnate
+- (If: Opposite Sex)
+  - (If Either: Female AND Age < 45 AND Health > 2 AND (Not: Pregnant) AND (Not Other Trait: Eunuch))
+    - ((Not: Self Married) OR (If: Self Consort/Spouse with Other))
+      - [pollinate](https://ck2.paradoxwikis.com/Console_commands)
+    - (If: Self Married And (Not: Self Consort/Spouse with Other))
+      - [cuckoo](https://ck2.paradoxwikis.com/Console_commands)
+
 # Increase Depopulation
 - (Not Modifier: [Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
   - 5%: (If: [holding_type](https://ck2.paradoxwikis.com/Conditions) `nomad`/`tribal` AND [num_of_settlements](https://ck2.paradoxwikis.com/Conditions) < 3) 1500%, (If: [hospital_level](https://ck2.paradoxwikis.com/Conditions) > 0) 150%
