@@ -22,7 +22,41 @@ Outcomes
     - Add Friend: Courtier/Vassal
   - _
     - +50 Piety
-- 15% 
+- 15%
+  - (If: [Follower of Dongo/Perkunas/Perun/Ukko](Modifiers)
+    - (Not Trait of Any Heir > Child > Ward > Lover > Spouse: Brave/Willful AND Not Already Scared of Thunders)
+      -  TOG.7507 []() for Above Target
+  - (If: [Follower of Jarilo/Lempo](Modifiers) AND Any Courtier/Vassal: (If: [Attraction Trigger](Triggers#Attraction)) AND (Not: [is_close_relative](https://ck2.paradoxwikis.com/Conditions) AND Prisoner))
+    - (If Courtier/Vassal: [Fair Trigger](Triggers#Fair) OR [Follower of Jarilo/Lempo](Modifiers))
+      - TOG.7509 for Above Target
+    - Random Courtier/Vassal
+      - TOG.7509 for Above Target
+  - (If: [Follower of Akka/Tsumburbara/Zemyna](Modifiers) AND ((If: Male OR (Female AND Age < 46)) AND (Not Trait: Celibate/Eunuch))
+    - (If Random Spouse: Same as above)
+      -  TOG.7511 
+  - (If: [Follower of Morana/Veles/Velnias](Modifiers)
+    - (If: (Heir > Child > Ward > Courtier AND Age > 3) AND Not Asked About Death for it) 
+      -   TOG.7513  for Above Target
+  - (If: [Follower of TapioAndMielikki](Modifiers)
+    -   TOG.7517
+- 20%
+  - (If: [Follower of Dongo/Perkunas/Perun/TapioAndMielikki](Modifiers)
+    -   TOG.7516
+  - (If: [Follower of Akka/Ayyur/Dievas](Modifiers)
+    -   TOG.7518
+  - (If: [Follower of Bida/Jarilo/Ukko/Zemyna](Modifiers)
+    -   TOG.7520
+  - (If: [Follower of Lempo/Veles/Velnias](Modifiers)
+    -   TOG.7522
+  - (If: [Follower of Morana/Tsumburbara](Modifiers)
+    -   TOG.7524
+- 50%
+  - (If: No Monument Already)
+    - TOG.7525
+- 30%
+  - Nothing
+- Wait for 1000 days + 1-400 days
+  - TOG.7100
 
 # Pick Patron Deity West African
 
