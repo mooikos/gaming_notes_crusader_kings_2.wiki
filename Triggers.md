@@ -69,6 +69,36 @@ Either
 - Trait: Pregnancy Finishing
 - Trait: Travelling
 
+## Infertile
+
+Both
+- Trait: Aztec Disease
+- Trait: Cancer
+- Trait: Celibate
+- Trait: Chaste
+- Trait: Depressed
+- Trait: Dysentery
+- Trait: Eunuch
+- Trait: Food Poisoning
+- Trait: Has Great Pox
+- Trait: Homosexual
+- Trait: Inbred
+- Trait: Incapable
+- Trait: Ill
+- Trait: Infirm
+- Trait: Leper
+- Trait: Mangled
+- Trait: Mastermind Theologian
+- Trait: Pneumonic
+- Trait: Scholarly Theologian
+- Trait: Severely Injured
+- Trait: Stressed
+- Trait: Weak
+
+## Infertile Trait
+
+Either
+
 ## Minor Deity
 
 Either
