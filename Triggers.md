@@ -19,6 +19,12 @@ Either
 - Trait: Imbecile
 - Trait: Slow
 
+## Fair
+
+Either
+- Trait: Fair
+- Trait: Groomed
+
 ## Ill
 
 Either
