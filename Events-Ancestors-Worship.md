@@ -25,12 +25,32 @@ Outcomes
 - 15%
   - (If: [Follower of Dongo/Perkunas/Perun/Ukko](Modifiers)
     - (Not Trait of Any Heir > Child > Ward > Lover > Spouse: Brave/Willful AND Not Already Scared of Thunders)
-      -  TOG.7507 []() for Above Target
+      - *You sit huddled up together by the fire, the air thick with tension. The skies..*
+      - Above Target: +50 Piety
+      - 25%
+        - (Not Trait: Brave)
+          - [Add Brave Effect](Effects#Add-Brave)
+        - (If Trait: Brave)
+          - +100 Prestige
+        - Add Trait Above Target: Wilful
+      - 15%
+        - Add Modifier: [Struck by Lightning](Modifiers#Struck-by-Lightning)
+      - 60% Nothing
   - (If: [Follower of Jarilo/Lempo](Modifiers) AND Any Courtier/Vassal: (If: [Attraction Trigger](Triggers#Attraction)) AND (Not: [is_close_relative](https://ck2.paradoxwikis.com/Conditions) AND Prisoner))
     - (If Courtier/Vassal: [Fair Trigger](Triggers#Fair) OR [Follower of Jarilo/Lempo](Modifiers))
-      - TOG.7509 for Above Target
-    - Random Courtier/Vassal
-      - TOG.7509 for Above Target
+      - *You are dancing at the fertility rite held in Jarilo's honor as your eyes find [From.GetTitledFirstName]'s across..*
+      - *You are dancing at the secret rite held in Lempo's honor as your eyes find [From.GetTitledFirstName]'s across..*
+      - _
+        - [Add Lustful Effect](Effects#Add-Lustful)
+        - +50 Piety
+        - [Unprotected Sex Effect](Effects#Unprotected-Sex)
+      - (Not: Lover)
+        - Add: Lover
+        - (If Trait: Homosexual)
+          - Add Other Trait: Homosexual
+        - [Unprotected Sex Effect](Effects#Unprotected-Sex)
+    - (Not: Above)
+      - Random Courtier/Vassal: Same as Above
   - (If: [Follower of Akka/Tsumburbara/Zemyna](Modifiers) AND ((If: Male OR (Female AND Age < 46)) AND (Not Trait: Celibate/Eunuch))
     - (If Random Spouse: Same as above)
       -  TOG.7511 
