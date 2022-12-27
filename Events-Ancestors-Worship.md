@@ -108,33 +108,67 @@ Outcomes
             - Below Scary a Story Recently
         - _
           - _
-      - (If: Heard a Story Recently)   TOG.7515
+      - (If: Heard a Story Recently)
         - *Your tale seemed to calm [From.GetTitledFirstName]. As you spoke, [From.GetSheHe] listened intently, while..*
         - *[From.GetTitledFirstName] listened to your tale for a while. Once it had calmed [From.GetHerHim], [From.GetSheHe] seemed to..
         - *Little [From.GetFirstName] listened in silence, a serious look on [From.GetHerHis] face. You could tell..*
         - *Little [From.GetFirstName] listened in silence, a terrified look on [From.GetHerHis] face. Towards the end..*
         - Same as Above
         - Remove Heard a Story Recently
-  - (If: [Follower of TapioAndMielikki](Modifiers)
-    -   TOG.7517
+  - (If: [Follower of TapioAndMielikki](Modifiers) AND (Not: [Hunters Physique](Modifiers#Hunters-Physique))
+    - *After each hunt you make sure to leave an offering for Tapio and Mielikki in thanks of..*
+    - Add Modifier: [Hunters Physique](Modifiers#Hunters-Physique) for 10 years
 - 20%
   - (If: [Follower of Dongo/Perkunas/Perun/TapioAndMielikki](Modifiers)
-    -   TOG.7516
-  - (If: [Follower of Akka/Ayyur/Dievas](Modifiers)
-    -   TOG.7518
-  - (If: [Follower of Bida/Jarilo/Ukko/Zemyna](Modifiers)
-    -   TOG.7520
+    - *Your reputation as a devout follower of Dongo/Perkunas/Perun/TapioAndMielikki has spread across the lands. Many..*
+    - Add Modifier Capital: [Inspired Warriors](Modifiers#Inspired-Warriors) for 10 years
+  - (If: [Follower of Akka/Ayyur/Dievas](Modifiers#Voice-of-AkkaAyyurDievas)
+    - *In your efforts to become more like the good Akka/Ayyur/Dievas, you have begun treating everyone..*
+    - Add Modifier: [Voice of Akka/Ayyur/Dievas](Modifiers#Voice-Of-AkkaAyyurDievas)
+  - (If: [Follower of Bida/Jarilo/Ukko/Zemyna](Modifiers) AND (Not Modifier Province: [Blessed Lands](Modifiers#Blessed-Lands))
+    - *Your efforts to make the most out Jarilo/Ukko/Zemyna's holy soil has turned you into a true inspiration..*
+    - *Your efforts to make [Root.Capital.GetName] famous for its markets and merchants has paid of. The..*
+    - (Not Capital: [Booming Prosperity Modifier](Modifiers#ProsperingFlourishingBooming-Prosperity))
+      - [Increase Prosperity Effect](Effects#Increase-Prosperity)
   - (If: [Follower of Lempo/Veles/Velnias](Modifiers)
-    -   TOG.7522
+    - *Following in the footsteps of Lempo/Veles/Velnias has brought you down many paths you would never otherwise tread..*
+    - (Not Plot: [plot_is_known_by](https://ck2.paradoxwikis.com/Conditions) Self)
+      - Plot Target Self > [is_close_relative](https://ck2.paradoxwikis.com/Conditions) > [is_landed](https://ck2.paradoxwikis.com/Conditions) > Any
+      - Reveal Plot to Target
   - (If: [Follower of Morana/Tsumburbara](Modifiers)
-    -   TOG.7524
+    - *In your search for wisdom in the name of Morana/Tsumburbura, you have had more than one..)
+    - 33% 
+      - +100 Culture Technology
+    - 33% 
+      - +100 Economy Technology
+    - 33% 
+      - +100 Military Technology
 - 50%
   - (If: No Monument Already)
-    - TOG.7525
+    - *Your [From.GetJobTitle], [From.GetTitledFirstName], has suggested that you build a great monument..*
+    - _
+      - -0.25 x Yearly Income (Min -20)
+      - Add Modifier Capital: [Building Monument](Modifiers#Building-Monument) for 1 year
+      - Wait for 365 days
+        - *Finally the monument is finished. It turned out just as you envisioned it, or perhaps even better. To celebrate..*
+        - Remove Modifier Capital: [Building Monument](Modifiers#Building-Monument)
+        - (If: Ancestral)
+          - Add Modifier Capital: [Ancestral Monument](Modifiers#Ancestral-Monument)
+          - +250 Prestige
+        - (If: Holy)
+          - Add Modifier Capital: [Holy Monument](Modifiers#Holy-Monument)
+          - +250 Piety
+        - Wait for 365 days
+          - (If: Owner of Province is not Contructor)
+            - Remove Modifier Capital: [Ancestral Monument](Modifiers#Ancestral-Monument)
+            - Remove Modifier Capital: [Holy Monument](Modifiers#Holy-Monument)
+          - Check again in 365 days
+    - _
+      - _
 - 30%
   - Nothing
 - Wait for 1000 days + 1-400 days
-  - TOG.7100
+  - [Main Deity Event](#-Main-Deity)
 
 # Pick Patron Deity West African
 
