@@ -190,7 +190,7 @@
 # Map
 
 ## Ancestral Monument
-- +0.1 Prestige Monthly
+- +10% Prestige Monthly
 
 ## Blessed Lands
 - +20% Taxes
@@ -201,7 +201,7 @@
 - -50% Levy Size
 
 ## Holy Monument
-- +0.1 Piety Monthly
+- +10% Piety Monthly
 
 ## Inspired Warriors
 - +25% Levy Size
