@@ -151,6 +151,9 @@
 - +0.5 Health
 - +0.1 Fertility
 
+## Left With Blessings
+- +10 Opinion for 5 years
+
 ## Loyal/Trusted Servant
 - +50 Opinion for 100 years
 - [obidient](https://ck2.paradoxwikis.com/Conditions)
