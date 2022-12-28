@@ -6,14 +6,26 @@ Either
 - Not Man: [Prefers Men Trigger](#Prefers-Men)
 - Woman: [Prefers Men Trigger](#Prefers-Men)
 
-## Bottom Tier Education
+## Congenital Negative
 
-Either
-- Trait: Amateurish Plotter
-- Trait: Detached Priest
-- Trait: Indulgent Wastrel
-- Trait: Misguided Warrior
-- Trait: Naive Appeaser
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
 
 ## Disease
 
@@ -27,6 +39,24 @@ Either
 - Trait: Dull
 - Trait: Imbecile
 - Trait: Slow
+
+## Education Bottom Tier
+
+Either
+- Trait: Amateurish Plotter
+- Trait: Detached Priest
+- Trait: Indulgent Wastrel
+- Trait: Misguided Warrior
+- Trait: Naive Appeaser
+
+## Education Top Tier
+
+Either
+- Trait: Brilliant Strategist
+- Trait: Elusive Shadow
+- Trait: Grey Eminence
+- Trait: Mastermind Theologian
+- Trait: Midas Touched
 
 ## Fair
 
@@ -131,9 +161,19 @@ Either
 ## Scarred
 
 Either
-- Grievously Scarred
-- Horrifically Scarred
-- Scarred
+- Trait: Grievously Scarred
+- Trait: Horrifically Scarred
+- Trait: Scarred
+
+## Sea Rider
+
+Either
+
+- Trait: Pirate
+- Trait: Ravager
+- Trait: Sea King
+- Trait: Sea Queen
+- Trait: Viking
 
 ## Seer
 
@@ -155,15 +195,6 @@ Either
 Either
 - Trait: Robust
 - Trait: Strong
-
-## Top Tier Education
-
-Either
-- Trait: Brilliant Strategist
-- Trait: Elusive Shadow
-- Trait: Grey Eminence
-- Trait: Mastermind Theologian
-- Trait: Midas Touched
 
 ## Unimportant
 
