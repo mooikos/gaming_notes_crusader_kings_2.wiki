@@ -4,7 +4,7 @@ Prerequisites
 - [Court Size Limit Game Rule](Game-Rules#Court-Size-Limit) is `on`
 - [has_full_court](https://ck2.paradoxwikis.com/Conditions), Ruler
 - Courtier > 2: Adult
-- Not Courtier > 2: ([has_minor_title](https://ck2.paradoxwikis.com/Conditions), [Important Character to Self Trigger](Triggers#Important-Character-to-Self), [is_councillor](https://ck2.paradoxwikis.com/Conditions), [is_heir](https://ck2.paradoxwikis.com/Conditions), [is_landed](https://ck2.paradoxwikis.com/Conditions), [prisoner](is_landed](https://ck2.paradoxwikis.com/Conditions)) OR ((Not: Landed) AND Married) OR (Not Child: Of Self OR [Important Character to Self Trigger](Triggers#Important-Character-to-Self))
+- Not Courtier > 2: ([has_minor_title](https://ck2.paradoxwikis.com/Conditions), [Important Character to Self Trigger](Triggers#Important-Character-to-Self), [is_councillor](https://ck2.paradoxwikis.com/Conditions), [is_heir](https://ck2.paradoxwikis.com/Conditions), [is_landed](https://ck2.paradoxwikis.com/Conditions), [prisoner](is_landed](https://ck2.paradoxwikis.com/Conditions) ) OR ((Not: Landed) AND Married) OR (Not Child: Of Self OR [Important Character to Self Trigger](Triggers#Important-Character-to-Self))
 
 # Pick Patron Deity
 
