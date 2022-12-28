@@ -173,6 +173,22 @@ Either
 - Trait: Trickster
 - Trait: War Elephant Leader
 
+## Lifestyle Any
+
+Either
+- [Lifestyle Diplomacy Trigger](Triggers#Lifestyle-Diplomacy)
+- [Lifestyle Intrigue Trigger](Triggers#Lifestyle-Intrigue)
+- [Lifestyle Learning Trigger](Triggers#Lifestyle-Learning)
+- [Lifestyle Martial Trigger](Triggers#Lifestyle-Martial)
+- [Lifestyle Stewardship Trigger](Triggers#Lifestyle-Stewardship)
+
+## Lifestyle Diplomacy
+
+Either
+- Trait: Game Master
+- Trait: Hedonist
+- Trait: Socializer
+
 ## Minor Deity
 
 Either
