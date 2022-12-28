@@ -19,7 +19,7 @@ Option:
   - Add Modifier Courtiers: [Left With Blessings](Modifiers#Left-With-Blessings)
   - -0.02 x Yearly Income (Min -5, Max -45)
 - _
-  _
+  -
 
 
 
