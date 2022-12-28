@@ -37,7 +37,7 @@
 - 2 years
 
 ## Dislike
-- +10 Opinion Self
+- +10 Opinion
 
 ## Distraught Seer
 - -1 Learning
@@ -219,7 +219,7 @@
 - +10% Piety Monthly
 
 ## Innovations Economy
-- +1 Technology Growth Economy
+- +100% Technology Spread Economy
 
 ## Inspired Warriors
 - +25% Levy Size
