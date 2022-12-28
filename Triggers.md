@@ -135,7 +135,7 @@ Either
 - Trait: Stressed
 - Trait: Weak
 
-## Kingslayer
+## Kinslayer
 
 Either
 - Trait: Dynastic Kinslayer
@@ -146,11 +146,25 @@ Either
 ## Leadership
 
 Either
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
+- Trait: Aggressive Leader
+- Trait: Battlefield Terrain Master
+- Trait: Cavalry Leader
+- Trait: Defender
+- Trait: Desert Expert
+- Trait: Direct Leader
+- Trait: Flanker
+- Trait: Flat Terrain Expert
+- Trait: Heavy Infantry Leader
+- Trait: Holy Warrior
+- Trait: Inspiring Leader
+- Trait: Jungle Expert
+- Trait: Light Foot Leader
+- Trait: Mountain Expert
+- Trait: Organizer
+- Trait: Rough Terrain Expert
+- Trait: Siege Leader
+- Trait: Trickster
+- Trait: War Elephant Leader
 
 ## Minor Deity
 
