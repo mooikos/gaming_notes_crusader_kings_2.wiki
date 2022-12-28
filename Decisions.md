@@ -6,6 +6,9 @@ Prerequisites
 - Courtier > 2: Adult
 - Not Courtier > 2: ([has_minor_title](https://ck2.paradoxwikis.com/Conditions), [Important Character to Self Trigger](Triggers#Important-Character-to-Self), [is_councillor](https://ck2.paradoxwikis.com/Conditions), [is_heir](https://ck2.paradoxwikis.com/Conditions), [is_landed](https://ck2.paradoxwikis.com/Conditions), [prisoner](https://ck2.paradoxwikis.com/Conditions)) OR ((Not: Landed) AND Married) OR (Not Child: Of Self OR [Important Character to Self Trigger](Triggers#Important-Character-to-Self))
 
+Outcomes
+- [Great Exodus Event](Events-Court-Maintenance#Great-Exodus)
+
 # Pick Patron Deity
 
 Cost
