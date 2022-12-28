@@ -2,8 +2,8 @@
 
 ## Court Size Limit
 
-- Limited
-- Non-Limited
+- On
+- Off
 
 ## Gender
 
