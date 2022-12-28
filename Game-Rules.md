@@ -1,5 +1,10 @@
 # Options
 
+## Court Size Limit
+
+- Limited
+- Non-Limited
+
 ## Gender
 
 - Default
