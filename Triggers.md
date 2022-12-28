@@ -91,6 +91,13 @@ Either
 - [Diseases](https://ck2.paradoxwikis.com/Traits#Diseases)
 - [Symptoms](https://ck2.paradoxwikis.com/Traits#Symptoms)
 
+## Important Character to Self
+
+Either
+- [historical](https://ck2.paradoxwikis.com/Conditions)
+- [is_immune_to_pruning](https://ck2.paradoxwikis.com/Conditions)
+- [is_important_character_to](https://ck2.paradoxwikis.com/Conditions)
+
 ## Inaccessible
 
 Either
