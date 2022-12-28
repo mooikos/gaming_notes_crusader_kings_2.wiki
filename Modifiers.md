@@ -36,6 +36,9 @@
 - -10 Opinion
 - 2 years
 
+## Dislike
+- +10 Opinion Self
+
 ## Distraught Seer
 - -1 Learning
 - -0.05 Prestige Monthly
@@ -141,6 +144,9 @@
 - +10 Opinion
 - 3 years
 
+## Innovations Strategic
+- +4 Martial
+
 ## Invigorated
 - +0.5 Health
 - +0.1 Fertility
@@ -182,9 +188,6 @@
 ## Respected by the People
 - +20 Opinion Same Religion
 
-## Strategic Innovation
-- +4 Martial
-
 ## Struck by Lightning
 - -3 Health
 
@@ -214,6 +217,9 @@
 
 ## Holy Monument
 - +10% Piety Monthly
+
+## Innovations Economy
+- +1 Technology Growth Economy
 
 ## Inspired Warriors
 - +25% Levy Size
