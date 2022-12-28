@@ -6,6 +6,15 @@ Either
 - Not Man: [Prefers Men Trigger](#Prefers-Men)
 - Woman: [Prefers Men Trigger](#Prefers-Men)
 
+## Bottom Tier Education
+
+Either
+- Trait: Amateurish Plotter
+- Trait: Detached Priest
+- Trait: Indulgent Wastrel
+- Trait: Misguided Warrior
+- Trait: Naive Appeaser
+
 ## Disease
 
 Either
@@ -139,6 +148,15 @@ Either
 Either
 - Trait: Robust
 - Trait: Strong
+
+## Top Tier Education
+
+Either
+- Trait: Brilliant Strategist
+- Trait: Elusive Shadow
+- Trait: Grey Eminence
+- Trait: Mastermind Theologian
+- Trait: Midas Touched
 
 ## Unimportant
 
