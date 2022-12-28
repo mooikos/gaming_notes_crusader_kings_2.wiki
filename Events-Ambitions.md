@@ -31,7 +31,7 @@ Outcomes
 - (If [Adept of Strategy](Modifiers#Adept-Of-Strategy))
   - +25 Prestige
 - (If Strategist)
-  - Add Modifier: [Strategic Innovation](Modifiers#Strategic-Innovation) for 1095 days
+  - Add Modifier: [Innovations Strategic](Modifiers#Innovations-Strategic) for 1095 days
 
 ### Drunken Warrior
 
