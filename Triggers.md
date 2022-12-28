@@ -21,6 +21,13 @@ Either
 - Trait: Ugly
 - Trait: Weak
 
+## Congenital Positive
+
+- Trait: Attractive
+- Trait: Brawny
+- Trait: Genius
+- Trait: Quick
+
 ## Disease
 
 Either
