@@ -128,6 +128,13 @@ Either
 - Female AND Not Trait: Homosexual
 - Male AND Trait: Homosexual
 
+## Scarred
+
+Either
+- Grievously Scarred
+- Horrifically Scarred
+- Scarred
+
 ## Seer
 
 Either
