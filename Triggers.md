@@ -8,24 +8,18 @@ Either
 
 ## Congenital Negative
 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
-- Trait: 
+- Trait: Clubfooted
+- Trait: Dwarf
+- Trait: Giant
+- Trait: Harelip
+- Trait: Hunchback
+- Trait: Imbecile
+- Trait: Inbred
+- Trait: Lisp
+- Trait: Slow
+- Trait: Stutter
+- Trait: Ugly
+- Trait: Weak
 
 ## Disease
 
@@ -117,7 +111,7 @@ Either
 
 ## Infertile Trait
 
-Both
+Either
 - Trait: Aztec Disease
 - Trait: Cancer
 - Trait: Celibate
@@ -140,6 +134,23 @@ Both
 - Trait: Severely Injured
 - Trait: Stressed
 - Trait: Weak
+
+## Kingslayer
+
+Either
+- Trait: Dynastic Kinslayer
+- Trait: Familial Kinslayer
+- Trait: Kinslayer
+- Trait: Tribal Kinslayer
+
+## Leadership
+
+Either
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
+- Trait: 
 
 ## Minor Deity
 
