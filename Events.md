@@ -8,6 +8,7 @@
 - [Chancellor Stewardship](Events-Chancellor-Stewardship)
 - [Chancellors Good](Events-Chancellors-Good)
 - [Court Maintenance](Events-Court-Maintenance)
+- [Education](Events-Education)
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
 - [Pet](Events-Pet)
