@@ -11,6 +11,7 @@
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
 - [Pet](Events-Pet)
+- [Society Relations](Events-Society-Relations)
 - [Traits](Events-Traits)
 
 # Template
