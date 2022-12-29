@@ -225,6 +225,10 @@
 ## Student of Strategy
 - +1 Martial
 
+## Under Suspicion
+- Visible Hidden Modifier OR [same_society_as](https://ck2.paradoxwikis.com/Conditions)
+- -0.5 Prestige Monthly
+
 ## Upsetting Vision
 - -1 Learning
 - -1 Stewardship
