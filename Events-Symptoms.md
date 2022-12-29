@@ -17,7 +17,7 @@ Prerequisites
 Outcomes
 - (If: Has Not Searched for a Physician in last 3 Years) AND (Not: [is_nomadic, is_tribal](https://ck2.paradoxwikis.com/Conditions) AND [Court Physician](https://ck2.paradoxwikis.com/Honorary_titles#General_titles)))
   - Wait for 11-41 days
-  - RIP.11051
+    - [Found a Court Physician Event](Events-Physician#Found-a-Court-Physician)
 - (If: [Court Physician](https://ck2.paradoxwikis.com/Honorary_titles#General_titles))
   - _
 - (If: [is_nomadic, is_tribal](https://ck2.paradoxwikis.com/Conditions) AND (Not: [Court Physician](https://ck2.paradoxwikis.com/Honorary_titles#General_titles)))
