@@ -147,6 +147,9 @@
 - +10 Opinion
 - 3 years
 
+## In Seclusion
+- -5 Diplomacy
+
 ## Innovations Strategic
 - +4 Martial
 
