@@ -230,6 +230,10 @@ Either
 - Trait: Sea Queen
 - Trait: Viking
 
+## Secret Self/Liege Religion
+
+- Same [secret_religion](https://ck2.paradoxwikis.com/Conditions) 
+
 ## Seer
 
 Either
