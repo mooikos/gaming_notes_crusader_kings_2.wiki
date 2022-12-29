@@ -201,6 +201,9 @@
 ## New Insights
 - +2 Learning
 
+## Outraged
+- -25 Opinion
+
 ## Overtaxed Subjects
 - -20% Taxes
 
