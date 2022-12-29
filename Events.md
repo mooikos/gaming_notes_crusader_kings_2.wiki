@@ -1,7 +1,6 @@
 # List
 
 - [Alliance](Events-Alliance)
-- [Ambition](Events-Ambitions)
 - [Ancestors Worship](Events-Ancestors-Worship)
 - [Birth](Events-Birth)
 - [Chancellor Learning](Events-Chancellor-Learning)
@@ -9,6 +8,7 @@
 - [Chancellors Good](Events-Chancellors-Good)
 - [Court Maintenance](Events-Court-Maintenance)
 - [Education](Events-Education)
+- [Focus](Events-Focus) (and Ambitions)
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
 - [On Action](Events-On-Action)
