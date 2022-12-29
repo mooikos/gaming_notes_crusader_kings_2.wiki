@@ -131,11 +131,10 @@
 - +2 Diplomacy
 
 ## Grateful
-- +15 Opinion
+- +15 Opinion Target
 
 ## Happy Parent
 - +15 Opinion
-- 12 months
 
 ## Hesitant Seer
 - +1 Learning
