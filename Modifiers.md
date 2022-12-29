@@ -1,5 +1,13 @@
 # Characters
 
+## Accused of Apostasy
+- -100 Opinion
+- Reason to Banish
+- Reason to Divorce
+- Reason to Execute
+- Reason to Prison
+- Reason to Revoke
+
 ## Adept of Strategy
 - +1 Martial
 - +1 Stewardship
