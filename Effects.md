@@ -4,6 +4,16 @@
   - Add Trait: Brave
   - Remove Trait: Craven
 
+# Add Kinslayer
+- (If: [is_ancestor_of, is_descendant_of, sibling](https://ck2.paradoxwikis.com/Conditions)) AND (Not: [Islam](https://ck2.paradoxwikis.com/Religion#Religion_groups) OR [is_tribal](https://ck2.paradoxwikis.com/Conditions)))
+  - Add Trait: Kinslayer
+- (If: [is_aunt_uncle_of, is_cousin_of, is_nibling_of](https://ck2.paradoxwikis.com/Conditions)) AND (Not: [Islam](https://ck2.paradoxwikis.com/Religion#Religion_groups) OR [is_tribal](https://ck2.paradoxwikis.com/Conditions)))
+  - Add Trait: Familial Kinslayer
+- (If: [dynasty](https://ck2.paradoxwikis.com/Conditions) Same as Target) AND (Not: [Islam](https://ck2.paradoxwikis.com/Religion#Religion_groups) OR [is_tribal](https://ck2.paradoxwikis.com/Conditions)))
+  - Add Trait: Dynastic Kinslayer
+- (If: Above AND [is_tribal](https://ck2.paradoxwikis.com/Conditions))
+  - Add Trait: Tribal Kinslayer
+
 # Add Lustful
 - (Not Trait: Caste/Lustful)
   - *Life spent in the arms of another, is a life spent well. I've gained the Lustful! trait.*
