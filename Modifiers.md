@@ -182,6 +182,11 @@
 - +0.5 Health
 - +0.1 Fertility
 
+## Known Demon Worshipper
+- -50 Opinion General
+- -1 Prestige Monthly
+- -3 Piety Monthly
+
 ## Left With Blessings
 - +10 Opinion for 5 years
 
