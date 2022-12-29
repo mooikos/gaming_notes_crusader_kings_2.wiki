@@ -109,7 +109,7 @@ Outcomes
       - -10 Piety
     - _
       - +1 Martial
-      - +15 Prestige
+      - -15 Prestige
 - Finish
 
 ### Toy Army
