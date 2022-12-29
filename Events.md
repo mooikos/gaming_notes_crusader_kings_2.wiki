@@ -12,7 +12,7 @@
 - [Hermetics](Events-Hermetics)
 - [Pet](Events-Pet)
 - [Society Relations](Events-Society-Relations)
-- [Symptoms](Events-Symptoms
+- [Symptoms](Events-Symptoms)
 - [Traits](Events-Traits)
 
 # Template
