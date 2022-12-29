@@ -87,6 +87,12 @@ Prerequisites
 Outcomes
 - +1 Martial
 
+### Sparring partner
+
+*Your daily routine involves repeatedly swinging your blade at a training dummy, however, you can..*
+
+
+
 ### Street Ruffians
 
 *As you make your way home late one night escorted by your bodyguard, you run..*
