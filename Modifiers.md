@@ -154,6 +154,9 @@
 ## Happy Parent
 - +15 Opinion
 
+## Hate
+- -50 Opinion
+
 ## Hesitant Seer
 - +1 Learning
 
