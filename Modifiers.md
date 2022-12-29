@@ -21,6 +21,16 @@
 ## Bargainer
 - +2 Stewardship
 
+## Bedridden
+- -2 Health
+- -3 Diplomacy
+- -3 Intrigue
+- -3 Learning
+- -3 Martial
+- -3 Stewardship
+- -30% Fertility
+- -100 Combat
+
 ## Blessing of Health
 - +2 Health
 
