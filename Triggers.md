@@ -28,6 +28,17 @@ Either
 - Trait: Genius
 - Trait: Quick
 
+## Devil Worshipper
+
+Either
+- Society: Bacchus Mystery
+- Society: Lucifer's Own
+- Society: The Cold Ones
+- Society: The Cult of Kali Purusha
+- Society: The Fellowship of Hel
+- Society: The Plaguebringers
+- Society: The Soul Eaters
+
 ## Disease
 
 Either
