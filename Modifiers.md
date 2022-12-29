@@ -42,6 +42,10 @@
 ## Blessing of Health
 - +2 Health
 
+## Branded Apostate
+- -10 Opinion General
+- -0.5 Prestige Monthly
+
 ## Confident Seer
 - +1 Diplomacy
 - +1 Intrigue
