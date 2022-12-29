@@ -66,16 +66,31 @@ Outcomes
   - Add Nickname
     - 500%: _
     - 5% Each: The Cleansing Flame, The Inquisitor, The Purifier, The Witch Hunter
-  - MNM.70300
+  - *Curse that damned [my_liege.GetLordSpiritualName], [my_liege.job_spiritual.GetFullName]! [my_liege.job_spiritual.GetSheHeCap] and..*
+  - Target Society: [is_close_relative, is_friend, same_realm]
+    - [Society Member Caught Event](#Society-Member-Caught)
 - _
   - Imprison Target
   - Same Target Modifiers as Above
-  - MNM.70310
+  - *Curse that damned [my_liege.GetLordSpiritualName], [my_liege.job_spiritual.GetFullName]! [my_liege.job_spiritual.GetSheHeCap] and..*
+  - Target Society: [is_close_relative, is_friend, same_realm]
+    - [Society Member Caught Event](#Society-Member-Caught)
 - _
   - Same Target Modifiers as Above
-  - MNM.70320
+  - *Curse that damned [my_liege.GetLordSpiritualName], [my_liege.job_spiritual.GetFullName]! [my_liege.job_spiritual.GetSheHeCap] and..*
+  - Target Society: [is_close_relative, is_friend, same_realm]
+    - [Society Member Caught Event](#Society-Member-Caught)
 - _
   - Add Modifier Target: [Accused of Apostasy](Modifiers#Accused-of-Apostasy) Self for 10 years
   - Add Modifier Chancellor Learning: [Outraged](Modifiers#Outraged) for 10 years
   - -10 Piety
-  - MNM.70330
+  - *Curse that damned [my_liege.GetLordSpiritualName], [my_liege.job_spiritual.GetFullName]! [my_liege.job_spiritual.GetSheHeCap] and..*
+
+# Society Member Caught
+
+*Disaster! Your fellow member of [Root.Society.GetName], [From.GetBestName], has been caught by..*
+
+Outcomes
+- (If Trait: Paranoid)
+  - [Decrease Visibility Effect](Effects#Decrease-Visibility)
+- _
