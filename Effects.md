@@ -60,6 +60,28 @@
   - Remove Modifier: [Prospering Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity)
   - Set Prosperity: 0
 
+# Decrease Visibility
+- (If: Visibility > 0)
+  - 50%: 
+    - -1 Visibility
+  - 20% x1.5 (If Trait: Deceitful, Paranoid, Patient, Schemer) x1.25 (If: Intrigue > 11) x1.25 (If: Intrigue > 13) x1.25 (If: Intrigue > 15)
+    - -2 Visibility
+  - 15% x Same as Above
+    - -3 Visibility
+  - 10% x Same as Above
+    - -4 Visibility
+  - 5% x Same as Above
+    - -5 Visibility
+  - (If: Visibility > 0)
+    - Set Visibility: 0
+- (If Modifier: [Highly Suspicious](Modifiers#Highly-Suspicious))
+  - Remove Modifier: [Highly Suspicious](Modifiers#Highly-Suspicious)
+  - Add Modifier: [Under Suspicion](Modifiers#Under-Suspicion)
+  - [Less Suspicious Event](Events-Society-Relations#Less-Suspicious)
+- (If Modifier: [Under Suspicion](Modifiers#Under-Suspicion))
+  - Remove Modifier: [Under Suspicion](Modifiers#Under-Suspicion)
+  - [Less Suspicious Event](Events-Society-Relations#Less-Suspicious)
+
 # Downgrade Seer
 - None => [Hesitant Seer](Modifiers#Hesitant-Seer)
 - [Confident Seer](Modifiers#Confident-Seer) => [Aspiring Seer](Modifiers#Aspiring-Seer)
