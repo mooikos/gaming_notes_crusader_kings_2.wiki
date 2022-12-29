@@ -149,7 +149,7 @@
 ## Hesitant Seer
 - +1 Learning
 
-## Highly Suspecious
+## Highly Suspicious
 - -1 Prestige Monthly
 - -1 Piety Monthly
 
