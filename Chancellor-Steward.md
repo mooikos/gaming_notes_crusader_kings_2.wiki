@@ -7,6 +7,7 @@ Outcomes
 - Add Modifier: [Grateful](Modifiers#Grateful) for 5 years
 - Wait for 366-455 days
   - (If: No War Happened)
-    - -50 Prestige
+    - *The warriors my [Root.GetMyTreasurerName] raised to fight for my glory have become disillusioned by my..*
     - Troops Stacks: Disband
+    - -50 Prestige
 
