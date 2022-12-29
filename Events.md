@@ -11,6 +11,7 @@
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
 - [Pet](Events-Pet)
+- [Physician](Events-Physician)
 - [Society Relations](Events-Society-Relations)
 - [Symptoms](Events-Symptoms)
 - [Traits](Events-Traits)
