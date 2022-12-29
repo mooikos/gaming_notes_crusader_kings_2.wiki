@@ -4,6 +4,7 @@
 - [Ambition](Events-Ambitions)
 - [Ancestors Worship](Events-Ancestors-Worship)
 - [Birth](Events-Birth)
+- [Chancellor Steward](Chancellor-Steward)
 - [Chancellors Good](Chancellors-Good)
 - [Court Maintenance](Events-Court-Maintenance)
 - [Health](Events-Health)
