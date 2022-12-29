@@ -149,6 +149,10 @@
 ## Hesitant Seer
 - +1 Learning
 
+## Highly Suspecious
+- -1 Prestige Monthly
+- -1 Piety Monthly
+
 ## Hunters Physique
 - +1 Health
 - +10 Combat
