@@ -37,6 +37,43 @@
   - *Excruciating pain is shooting through your whole body, originating from the stump where your leg used to..*
   - Add Trait: One-Legged
 
+# Change Rain
+- [Remove Rain Modifier Effect](#Remove-Rain-Modifier)
+- (If Modifier Province: [Africa Heavy Rain](Modifiers#Africa-Heavy-Rain))
+  - 10% x2 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (If: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather)
+    - (If Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+      - Remove Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+    - Add Modifier Province: [Africa Drought Risk](Modifiers#Africa-Drought-Risk) permanently
+  - 10% x2 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (Not: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather)
+    - Add Modifier Province: [Africa Light Rain](Modifiers#Africa-Light-Rain) permanently
+  - 10% _
+- (If Modifier Province: [Africa Light Rain](Modifiers#Africa-Light-Rain))
+  - 10% x2 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (If: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather) x2 (If: Had [Africa Light Rain](Modifiers#Africa-Light-Rain) > 3600 days) x2 (If: Had [Africa Light Rain](Modifiers#Africa-Light-Rain) > 6000 days)
+    - (If Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+      - Remove Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+    - Add Modifier Province: [Africa Drought Risk](Modifiers#Africa-Drought-Risk) permanently
+  - 10% x3 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (Not: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather)
+    - Add Modifier Province: [Africa Heavy Rain](Modifiers#Africa-Heavy-Rain) permanently
+  - 10% _
+- (If Modifier Province: [Africa Drought Risk](Modifiers#Africa-Drought-Risk))
+  - 10% x2 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (Not: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain)
+    - (If Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+      - Remove Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+    - Add Modifier Province: [Africa Drought Risk](Modifiers#Africa-Drought-Risk) permanently
+  - 10% x3 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (Not: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather)
+    - Add Modifier Province: [Africa Light Rain](Modifiers#Africa-Light-Rain) permanently
+  - 10% _
+- (If Modifier Province: [Africa Drought](Modifiers#Africa-Drought))
+  - 10% x3 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (Not: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather) x2 (If: Had [Africa Light Rain](Modifiers#Africa-Light-Rain) > 3600 days) x2 (If: Had [Africa Light Rain](Modifiers#Africa-Light-Rain) > 6000 days)
+    - Add Modifier Province: [Africa Heavy Rain](Modifiers#Africa-Heavy-Rain) permanently
+  - 15% x3 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (If: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (Not: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather) x2 (If: Had [Africa Drought](Modifiers#Africa-Drought) > 3600 days) x2 (If: Had [Africa Drought](Modifiers#Africa-Drought) > 6000 days)
+    - (If Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+      - Remove Modifier: [Africa Successful Rituals](Modifiers#Africa-Successful-Rituals)
+    - Add Modifier Province: [Africa Drought Risk](Modifiers#Africa-Drought-Risk) permanently
+  - 10% x2 (Not: [Any Neighbour Province Has Light Rain Effect](Triggers#Any-Neighbour-Province-Has-Light-Rain) x2 (Not: [Any Neighbour Province Has Heavy Rain Effect](Triggers#Any-Neighbour-Province-Has-Heavy-Rain) x2 (If: [Any Neighbour Province Has Dry Weather Effect](Triggers#Any-Neighbour-Province-Has-Dry-Weather)
+    - _
+- Weather will not change again for 300 days
+
 # Decrease Depopulation
 - (If Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation))
   - Remove Modifier: [Minor Depopulation](Modifiers#MinorSignificantSevere-Depopulation)
@@ -128,6 +165,12 @@
 - (If Modifier: [Flourishing Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity))Prosperity))
   - Add Modifier: [Booming Prosperity](Modifiers#ProsperingFlourishingBooming-Prosperity) permanently
   - Set Prosperity: 500
+
+# Remove Rain Modifier
+- Remove Modifier: [Africa Drought](Modifiers#Africa-Drought)
+- Remove Modifier: [Africa Drought Risk](Modifiers#Africa-Drought-Risk)
+- Remove Modifier: [Africa Heavy Rain](Modifiers#Africa-Heavy-Rain)
+- Remove Modifier: [Africa Light Rain](Modifiers#Africa-Light-Rain)
 
 # Remove Scrying Omen
 - Remove Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
