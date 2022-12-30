@@ -118,7 +118,7 @@ Outcomes
 *Your daily routine involves repeatedly swinging your blade at a training dummy, however, you can..*
 
 Outcomes
-- (If Realm Character: Age > 15, Male) AND (Not Realm Character: Age > 49, [is_friend, is_rival](https://ck2.paradoxwikis.com/Conditions) ) AND (Not Trait Realm Character: Incapable, Infirm))
+- (If Realm Character: Age > 15, Age < 50 Male) AND (Not Realm Character: [is_friend, is_rival](https://ck2.paradoxwikis.com/Conditions) AND (Not Trait Realm Character: Incapable, Infirm)
   - Self and Target become Sparring Partner
   - Add Friend: Target
 - _
