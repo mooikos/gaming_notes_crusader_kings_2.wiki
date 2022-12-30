@@ -2,6 +2,7 @@
 
 - [Alliance](Events-Alliance)
 - [Ancestors Worship](Events-Ancestors-Worship)
+- [African](Events-African)
 - [Birth](Events-Birth)
 - [Chancellor Learning](Events-Chancellor-Learning)
 - [Chancellor Stewardship](Events-Chancellor-Stewardship)
