@@ -37,6 +37,21 @@
   - *Excruciating pain is shooting through your whole body, originating from the stump where your leg used to..*
   - Add Trait: One-Legged
 
+# Calculate Weather Status
+- (If: Mostly Drought > Drought Risk > Light Rain > Heavy Rain)
+  - Mostly Drought / Drought Risk / Light Rain / Heavy Rain
+- (If: Any Rain > Any Drought)
+  - One Rain is Higher than One Drought
+- (If: Light Rain > Drought)
+  - Light Rain is Higher than Drought
+- (If: Light Rain > Drought Risk)
+  - Light Rain is Higher than Drought Risk
+- (If: Heavy Rain > Drought)
+  - Heavy Rain is Higher than Drought
+- (If: Heavy Rain > Drought Risk)
+  - Heavy Rain is Higher than Drought Risk
+
+
 # Change Rain
 - [Remove Rain Modifier Effect](#Remove-Rain-Modifier)
 - (If Modifier Province: [Africa Heavy Rain](Modifiers#Africa-Heavy-Rain))
