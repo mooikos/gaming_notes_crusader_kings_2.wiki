@@ -2,6 +2,32 @@
 
 ## [Focus: War](https://ck2.paradoxwikis.com/Focus#Focuses)
 
+### (Regular Triggers)
+
+Prerequisites
+- Age > 15
+- Not: Busy with Other Things, [in_command](https://ck2.paradoxwikis.com/Conditions), Incapable, Prisoner
+- Not Trait: Infirm
+
+Chance
+- 1 ~ every 3 years
+
+Outcomes
+- 30% (Not: Recent Run Training)
+  - [WoL.11101]
+- 30% (Not Trait: Slothful) AND (If Trait Courtier: Slothful)
+  - [WoL.11102]
+- 30% (Not: Recent Spear Throwing)
+  - [WoL.11103]
+- 30% (Not Friend: Sparring Partner)
+  - [WoL.11110]
+- 30% (If: Sparring Partner) AND (If Friend: Sparring Partner)
+  - [WoL.11113]
+- 30% (If: Sparring Partner) AND (If Friend: Sparring Partner)
+  - [WoL.11114]
+- 30% (Not Recent Wargame)
+  - [WoL.11115]
+
 ### Alexander/Ashoka the Great
 
 *History is a subject that has always fascinated you, and you have spent the last few weeks..*
