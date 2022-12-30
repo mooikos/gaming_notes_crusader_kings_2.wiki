@@ -12,6 +12,18 @@
 - +1 Martial
 - +1 Stewardship
 
+## Africa Prosperity Festival
+- +5% Piety Monthly
+
+## Africa Rain Dance Rituals
+- +5% Piety Monthly
+- +5% Army Morale
+
+## Africa Successful Rituals
+- +5% Piety Monthly
+- +10% Army Size
+- +15% Army Morale
+
 ## Akka/Tsumburburas/Zemyna's Blessing
 - +20% Fertility
 
