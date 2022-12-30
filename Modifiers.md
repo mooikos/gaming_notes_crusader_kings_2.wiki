@@ -254,6 +254,37 @@
 
 # Map
 
+## Africa Drought
+- -20%  Castle Tax, City Tax, Temple Tax
+- -100% Tribal Tax
+- -10%  Levy Size
+- -20%  Levy Reinforcement Rate
+- -2    Supply Limit
+- +2%   Local Revolt Risk
+- -20%  Disease Resistance
+
+## Africa Drought Risk
+- -10%  Castle Tax, City Tax, Temple Tax
+- -50%  Tribal Tax
+- -20%  Levy Reinforcement Rate
+- -2    Supply Limit
+- +1%   Local Revolt Risk
+
+## Africa Heavy Rain
+- +10%  Castle Tax, City Tax, Temple Tax
+- +100% Tribal Tax
+- +10%  Levy Size
+- +20%  Levy Reinforcement Rate
+- -2%   Local Revolt Risk
+- -15%  Disease Resistance
+
+## Africa Light Rain
+- +5%   Castle Tax, City Tax, Temple Tax
+- +50% Tribal Tax
+- +10%  Levy Size
+- +10%  Levy Reinforcement Rate
+- -1%   Local Revolt Risk
+
 ## Ancestral Monument
 - +10% Prestige Monthly
 
