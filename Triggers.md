@@ -6,10 +6,14 @@ Either Region East / Central / West Africa
 - Region: [Africa Drought Modifier](Modifiers#Africa-Drought)
 - Region: [Africa Drought Risk Modifier](Modifiers#Africa-Drought-Risk)
 
-## Any Neighbour Province Has Light/Heavy Rain
+## Any Neighbour Province Has Heavy Rain
 
-Either Region East / Central / West Africa
+- Region East / Central / West Africa
 - Region: [Africa Heavy Rain Modifier](Modifiers#Africa-Heavy-Rain)
+
+## Any Neighbour Province Has Light Rain
+
+- Region East / Central / West Africa
 - Region: [Africa Light Rain Modifier](Modifiers#Africa-Light-Rain)
 
 ## Attraction
