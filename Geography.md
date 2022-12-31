@@ -1,5 +1,7 @@
 # Areas
 
+*coming from `map\geographical_region.txt`*
+
 .. .. ..
 
 ## Africa Central
