@@ -38,7 +38,7 @@
   - Add Trait: One-Legged
 
 # Calculate Weather Status
-- (If: Mostly Drought > Drought Risk > Light Rain > Heavy Rain)
+- (If: Mostly Drought >= Drought Risk >= Light Rain >= Heavy Rain)
   - Mostly Drought / Drought Risk / Light Rain / Heavy Rain
 - (If: Any Rain > Any Drought)
   - One Rain is Higher than One Drought
