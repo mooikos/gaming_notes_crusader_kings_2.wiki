@@ -1,3 +1,10 @@
+# Aggregated
+
+## Central/East/West Africa
+- [Central Africa](#Africa-Central)
+- [East Africa](#Africa-East)
+- [West Africa](#Africa-West)
+
 # Areas
 
 *coming from `map\geographical_region.txt`*
