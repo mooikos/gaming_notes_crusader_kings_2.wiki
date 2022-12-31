@@ -1,5 +1,13 @@
 # List
 
+## Africa Has Rain/Drought
+
+Either
+- [Africa Drought Modifier](Modifiers#Africa-Drought)
+- [Africa Drought Risk Modifier](Modifiers#Africa-Drought-Risk)
+- [Africa Heavy Rain Modifier](Modifiers#Africa-Heavy-Rain)
+- [Africa Light Rain Modifier](Modifiers#Africa-Light-Rain)
+
 ## Any Neighbour Province Has Dry Weather
 
 Either Region East / Central / West Africa
