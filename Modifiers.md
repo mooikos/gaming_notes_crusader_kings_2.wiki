@@ -317,6 +317,10 @@
 ## Inspired Warriors
 - +25% Levy Size
 
+## Local Relief Efforts
+- +15% Army Morale
+- -1% Local Revolt Risk
+
 ## Minor/Significant/Severe Depopulation
 - -20%/-40%/-60% Castle Tax, City Tax, Temple Tax, Tribal Tax
 - +5%/+10%/+25% Disease Resistance
