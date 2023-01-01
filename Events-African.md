@@ -21,7 +21,7 @@ Outcomes
 - 10% ((If Demesne: [Africa Heavy Rain](Modifiers#Map) for < 9 years) AND (If Artifact: Weapon OR Armour)) x1.5 (If: [Mostly Heavy Rain](Effects#Calculate-Weather-Status)) x1.5 (If Capital: [Africa Heavy Rain](Modifiers#Map)) x1.5 (If: Artifacts > 4) x0.1 (If: Had already HF.15124)
   - HF.15124
 - 10% (If Demesne: [Africa Drought Risk](Modifiers#Map) AND (Not Modifier: [Africa Prosperity Festival / Rain Dance Rituals](Modifiers#Africa-Prosperity-Festival))) x1.5 (If: [Mostly Drought/Drought Risk](Effects#Calculate-Weather-Status))
-  - HF.15103
+  - [The Cursed Skies Event](#The-Cursed-Skies)
 - 10% (If: [Mostly Drought/Drought Risk](Effects#Calculate-Weather-Status) AND (Not: [Mostly Heavy/Light Rain](Effects#Calculate-Weather-Status)) AND (If Province: [Africa Drought/Drought Risk](Modifiers#Map) AND (Not Province: [Local Relief Efforts Modifier](Modifiers#Local-Relief-Efforts)))) AND (Not Capital: [Africa Drought Risk](Modifiers#Map) AND [Local Relief Efforts Modifier](Modifiers#Local-Relief-Efforts))) x1.5 (If: [Mostly Drought](Effects#Calculate-Weather-Status))
   - HF.15111
 - 10% (If Demesne: [Africa Drought](Modifiers#Map) for < 1 year AND (Not: Slow Fever)) x1.5 (If: [Mostly Drought](Effects#Calculate-Weather-Status) AND (Not: [Mostly Drought Risk / Light/Heavy Rain](Effects#Calculate-Weather-Status))) x0.5 (If Demesne: ([Africa Drought](Modifiers#Map) AND (Not: HF.15?))) x1.5 (If: [Africa Drought](Modifiers#Map) for < 1 year)
