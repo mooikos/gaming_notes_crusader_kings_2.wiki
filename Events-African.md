@@ -31,7 +31,19 @@ Outcomes
 - 10% _
   - _
 
+# The Cursed Skies
 
+*[drought_province.GetName] have gone weeks without rain. Watering holes for grazing animals are shrinking, and as..*
 
+*The dry season in [drought_province.GetName] is becoming dangerous. While the land suffers, ravaged by bush..*
 
-
+Outcomes
+- _
+  - (If [is_tribal](https://ck2.paradoxwikis.com/Conditions))
+    - -0.1 x Yearly Income Gold (Min -5, Max -15)
+    - -25 Prestige
+  - (Not [is_tribal](https://ck2.paradoxwikis.com/Conditions))
+    - -1 Gold (Min -15, Max -550)
+  - Add Modifier Random [Africa Drought/Drought Risk](Modifiers#Map): [Africa Rain Dance Rituals Modifier](Modifiers#Africa-Rain-Dance-Rituals) permanently
+- _
+  - _
