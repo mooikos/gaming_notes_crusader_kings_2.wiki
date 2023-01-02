@@ -12,6 +12,7 @@
 - [Focus](Events-Focus) (and Ambitions)
 - [Health](Events-Health)
 - [Hermetics](Events-Hermetics)
+- [Holy Fury](Events-Holy-Fury)
 - [On Action](Events-On-Action)
 - [Pet](Events-Pet)
 - [Physician](Events-Physician)
