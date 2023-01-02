@@ -1,4 +1,4 @@
-# Bi-Yearly
+# 2 Years
 
 Regular
 - ??
@@ -8,3 +8,9 @@ Regular
 
 Random
 - ??
+
+# 5 Years
+
+Regular
+- 2% (If Focus: Hunting / War) (Not Trait: Uncouth)
+  - [Uncouth Add Event](Events-Holy-Fury#Uncouth-Add)
