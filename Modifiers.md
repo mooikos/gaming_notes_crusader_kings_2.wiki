@@ -70,6 +70,9 @@
 - -10 Opinion
 - 2 years
 
+## Disappointed
+- -5 Opinion
+
 ## Dislike
 - +10 Opinion
 
