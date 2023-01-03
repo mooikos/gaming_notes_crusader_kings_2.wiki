@@ -215,6 +215,12 @@ Either
 - Trait: Trickster
 - Trait: War Elephant Leader
 
+## Learned
+
+- Trait:
+- Trait:
+- Trait:
+
 ## Lifestyle Any
 
 Either
@@ -231,6 +237,15 @@ Either
 - Trait: Hedonist
 - Trait: Socializer
 
+## Mental Disorder
+
+Either
+- Trait: Depressed
+- Trait: Drunkard
+- Trait: Lunatic
+- Trait: Possessed
+- Trait: Stressed
+
 ## Minor Deity
 
 Either
@@ -241,6 +256,18 @@ Either
 Either
 - Modifier: [Distressing Vision](Modifiers#Distressing-Vision)
 - Modifier: [Pleasing Vision](Modifiers#Pleasing-Vision)
+
+## Physician Bad
+
+Either
+- [Severe Disability Trigger](Triggers#Severe-Disability)
+- [Mental Disorder Trigger](Triggers#Mental-Disorder)
+
+## Physician Good
+
+Either
+- 
+- Religion: Jewish Group
 
 ## Prefers Men
 
@@ -276,6 +303,16 @@ Either
 - Modifier: [Confident Seer](Modifiers#Confident-Seer)
 - Modifier: [Distraught Seer](Modifiers#Distraught-Seer)
 - Modifier: [Hesitant Seer](Modifiers#Hesitant-Seer)
+
+## Severe Disability
+
+Either
+- Trait: Blinded
+- Trait: Infirm
+- Trait: Inbred
+- Trait: Incapable
+- Trait: Maimed
+- Trait: Mangled
 
 ## Smart
 
