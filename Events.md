@@ -4,6 +4,7 @@
 - [Ancestors Worship](Events-Ancestors-Worship)
 - [African](Events-African)
 - [Birth](Events-Birth)
+- [Chancellor Intrigue](Events-Chancellor-Intrigue)
 - [Chancellor Learning](Events-Chancellor-Learning)
 - [Chancellor Stewardship](Events-Chancellor-Stewardship)
 - [Chancellors Good](Events-Chancellors-Good)
