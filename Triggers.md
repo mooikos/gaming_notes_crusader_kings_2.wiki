@@ -217,9 +217,12 @@ Either
 
 ## Learned
 
-- Trait:
-- Trait:
-- Trait:
+- Trait: Erudite
+- Trait: Faqih
+- Trait: Mastermind Theologian
+- Trait: Renowned Physician
+- Trait: Scholar
+- Trait: Scholarly Theologian
 
 ## Lifestyle Any
 
@@ -260,13 +263,13 @@ Either
 ## Physician Bad
 
 Either
-- [Severe Disability Trigger](Triggers#Severe-Disability)
-- [Mental Disorder Trigger](Triggers#Mental-Disorder)
+- [Severe Disability Trigger](#Severe-Disability)
+- [Mental Disorder Trigger](#Mental-Disorder)
 
 ## Physician Good
 
 Either
-- 
+- [Learned Trigger](#Learned)
 - Religion: Jewish Group
 
 ## Prefers Men
