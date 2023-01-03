@@ -2,6 +2,9 @@
 
 *My [Root.GetMyTreasurerName], [From.GetTitledFirstName], tells me that [From.GetPossPronoun] efforts at praising..*
 
+Requirements
+- Chancellor Action: Build Legend
+
 Outcomes
 - 3 x Troops Stacks: 7.5% of Max Levies (Min 100, Max 3000)
 - Add Modifier: [Grateful](Modifiers#Grateful) for 5 years
