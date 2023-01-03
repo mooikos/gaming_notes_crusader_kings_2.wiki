@@ -20,7 +20,7 @@ Outcomes
 - 30% (Not: Recent Spear Throwing)
   - [WoL.11103]
 - 30% (Not Friend: Sparring Partner)
-  - [WoL.11110]
+  - [Sparring Partner](#Sparring-Partner)
 - 30% (If: Sparring Partner) AND (If Friend: Sparring Partner)
   - [WoL.11113]
 - 30% (If: Sparring Partner) AND (If Friend: Sparring Partner)
@@ -113,7 +113,7 @@ Prerequisites
 Outcomes
 - +1 Martial
 
-### Sparring partner
+### Sparring Partner
 
 *Your daily routine involves repeatedly swinging your blade at a training dummy, however, you can..*
 
@@ -205,3 +205,31 @@ Prerequisites
 
 Outcomes
 - +1 Martial
+
+# Stewardship
+
+## [Focus: Business](https://ck2.paradoxwikis.com/Focus#Focuses)
+
+### Book Keeping
+
+??
+
+### Delegation
+
+??
+
+### Land Survey
+
+??
+
+### Servant Staff
+
+??
+
+### The Garden
+
+??
+
+### The Inn
+
+??
