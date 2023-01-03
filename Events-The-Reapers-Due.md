@@ -42,7 +42,6 @@ Outcomes
           - Liege: -50 Prestige
           - Add Modifier Liege: [Disappointed](Modifiers#Disappointed)
       - (If Self is Physician) Wait for 401 days
-        - RIP.4033
         - *I have published my work on the four humors. My ideas about black bile, phlegm, blood and yellow..*
         - *I have published my work on herbalism and signatures. My ideas about how herbs can be used to..*
         - *I have published my work on miasma. My ideas about how corrupted air emanates from rotting organic matter and causes..*
